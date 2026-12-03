@@ -263,13 +263,13 @@
         "Lena Carta",
         "Lukas Drexler",
         "Annika Hennes",
-        "Clemens Rosner",
+        "Clemens Rösner",
         "Melanie Schmidt"
       ],
-      "title": "FPT Approximations for Fair $ k $-Min-Sum-Radii",
+      "title": "FPT Approximations for Fair $k$-Min-Sum-Radii",
       "venue": "arXiv preprint",
       "year": "2024",
-      "url": "https://scholar.google.com/scholar?q=FPT%20Approximations%20for%20Fair%20%24%20k%20%24-Min-Sum-Radii",
+      "url": "http://arxiv.org/abs/2410.00598",
       "num": 18,
       "repo_title": "FPT Approximations for Fair $k$-Min-Sum-Radii"
     },
@@ -674,22 +674,6 @@
       "repo_title": "Fair $k$-center clustering for data summarization"
     },
     {
-      "key": "kleindessner2019guarantees",
-      "authors": [
-        "Matthäus Kleindessner",
-        "Samira Samadi",
-        "Pranjal Awasthi",
-        "Jamie Morgenstern"
-      ],
-      "title": "Guarantees for spectral clustering with fairness constraints",
-      "venue": "International Conference on Machine Learning (ICML)",
-      "year": "2019",
-      "url": "https://arxiv.org/abs/1901.08668",
-      "ai_added": true,
-      "num": 47,
-      "repo_title": "Guarantees for spectral clustering with fairness constraints"
-    },
-    {
       "key": "DBLP:conf/icml/KnittelSDH23",
       "authors": [
         "Marina Knittel",
@@ -701,7 +685,7 @@
       "venue": "International Conference on Machine Learning (ICML)",
       "year": "2023",
       "url": "https://scholar.google.com/scholar?q=Generalized%20Reductions%3A%20Making%20any%20Hierarchical%20Clustering%20Fair%20and%20Balanced%20with%20Low%20Cost",
-      "num": 48,
+      "num": 47,
       "repo_title": "Generalized reductions: making any hierarchical clustering fair and balanced with low cost"
     },
     {
@@ -716,7 +700,7 @@
       "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
       "year": "2023",
       "url": "https://scholar.google.com/scholar?q=Fair%2C%20Polylog-Approximate%20Low-Cost%20Hierarchical%20Clustering",
-      "num": 49,
+      "num": 48,
       "repo_title": "Fair, polylog-approximate low-cost hierarchical clustering"
     },
     {
@@ -732,7 +716,7 @@
       "venue": "Symposium on Discrete Algorithms (SODA)",
       "year": "2011",
       "url": "https://scholar.google.com/scholar?q=The%20matroid%20median%20problem",
-      "num": 50
+      "num": 49
     },
     {
       "key": "krishnaswamy2018constant",
@@ -745,7 +729,7 @@
       "venue": "Symposium on Theory of Computing (STOC)",
       "year": "2018",
       "url": "https://scholar.google.com/scholar?q=Constant%20approximation%20for%20%24k%24-median%20and%20%24k%24-means%20with%20outliers%20via%20iterative%20rounding",
-      "num": 51
+      "num": 50
     },
     {
       "key": "MahabadiV20",
@@ -758,7 +742,7 @@
       "year": "2020",
       "url": "https://arxiv.org/abs/2002.06742",
       "ai_added": true,
-      "num": 52,
+      "num": 51,
       "repo_title": "Individual fairness for $k$-clustering"
     },
     {
@@ -771,7 +755,7 @@
       "venue": "Conference on Learning Theory (COLT)",
       "year": "2021",
       "url": "https://scholar.google.com/scholar?q=Approximation%20algorithms%20for%20socially%20fair%20clustering",
-      "num": 53,
+      "num": 52,
       "repo_title": "Approximation algorithms for socially fair clustering"
     },
     {
@@ -784,7 +768,7 @@
       "venue": "International Colloquium on Automata, Languages, and Programming (ICALP)",
       "year": "2020",
       "url": "https://scholar.google.com/scholar?q=Proportionally%20fair%20clustering%20revisited",
-      "num": 54,
+      "num": 53,
       "repo_title": "Proportionally fair clustering revisited"
     },
     {
@@ -800,7 +784,7 @@
       "venue": "Annual Review of Statistics and Its Application",
       "year": "2021",
       "url": "https://scholar.google.com/scholar?q=Algorithmic%20fairness%3A%20Choices%2C%20assumptions%2C%20and%20definitions",
-      "num": 55
+      "num": 54
     },
     {
       "key": "ChakrabartyN21",
@@ -813,7 +797,7 @@
       "year": "2021",
       "url": "https://arxiv.org/abs/2106.12150",
       "ai_added": true,
-      "num": 56,
+      "num": 55,
       "repo_title": "Better Algorithms for Individually Fair $k$-Clustering"
     },
     {
@@ -826,8 +810,8 @@
       "title": "Polynomial-Time Constant-Approximation for Fair Sum-of-Radii Clustering",
       "venue": "arXiv preprint",
       "year": "2025",
-      "url": "https://scholar.google.com/scholar?q=Polynomial-Time%20Constant-Approximation%20for%20Fair%20Sum-of-Radii%20Clustering",
-      "num": 57,
+      "url": "http://arxiv.org/abs/2504.14683",
+      "num": 56,
       "repo_title": "Polynomial-Time Constant-Approximation for Fair Sum-of-Radii Clustering"
     },
     {
@@ -841,7 +825,7 @@
       "venue": "arXiv preprint",
       "year": "2022",
       "url": "https://scholar.google.com/scholar?q=Fair%20range%20k-center",
-      "num": 58,
+      "num": 57,
       "repo_title": "Fair $k$-Center Clustering"
     },
     {
@@ -854,7 +838,7 @@
       "venue": "International Colloquium on Automata, Languages, and Programming (ICALP)",
       "year": "2018",
       "url": "https://scholar.google.com/scholar?q=Privacy%20Preserving%20Clustering%20with%20Constraints",
-      "num": 59
+      "num": 58
     },
     {
       "key": "DBLP:conf/waoa/0001SS19",
@@ -867,7 +851,7 @@
       "venue": "Approximation, Randomization, and Combinatorial Optimization (APPROX)",
       "year": "2019",
       "url": "https://scholar.google.com/scholar?q=Fair%20Coresets%20and%20Streaming%20Algorithms%20for%20Fair%20k-means",
-      "num": 60,
+      "num": 59,
       "repo_title": "Fair Coresets and Streaming Algorithms for Fair $k$-means"
     },
     {
@@ -879,7 +863,7 @@
       "venue": "ACM Transactions on Algorithms (TALG)",
       "year": "2016",
       "url": "https://scholar.google.com/scholar?q=Improved%20approximation%20algorithms%20for%20matroid%20and%20knapsack%20median%20problems%20and%20applications",
-      "num": 61
+      "num": 60
     },
     {
       "key": "tonin2025accelerating",
@@ -893,7 +877,7 @@
       "venue": "arXiv preprint",
       "year": "2025",
       "url": "https://scholar.google.com/scholar?q=Accelerating%20Spectral%20Clustering%20under%20Fairness%20Constraints",
-      "num": 62,
+      "num": 61,
       "repo_title": "Accelerating Spectral Clustering under Fairness Constraints"
     },
     {
@@ -907,7 +891,7 @@
       "year": "2022",
       "url": "https://arxiv.org/abs/2106.14043",
       "ai_added": true,
-      "num": 63,
+      "num": 62,
       "repo_title": "Improved approximation algorithms for individually fair clustering"
     },
     {
@@ -922,7 +906,7 @@
       "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS)",
       "year": "2023",
       "url": "https://scholar.google.com/scholar?q=Scalable%20Spectral%20Clustering%20with%20Group%20Fairness%20Constraints",
-      "num": 64,
+      "num": 63,
       "repo_title": "Scalable spectral clustering with group fairness constraints"
     },
     {
@@ -937,7 +921,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2606.07285",
       "ai_added": true,
-      "num": 65,
+      "num": 64,
       "repo_title": "Improved Lower Bounds for Proportionally Fair Clustering"
     },
     {
@@ -952,7 +936,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2605.13759",
       "ai_added": true,
-      "num": 66,
+      "num": 65,
       "repo_title": "Fast and effective algorithms for fair clustering at scale"
     },
     {
@@ -968,7 +952,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2604.16061",
       "ai_added": true,
-      "num": 67,
+      "num": 66,
       "repo_title": "Constant-Factor Approximations for Doubly Constrained Fair k-Center, k-Median and k-Means"
     },
     {
@@ -984,7 +968,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2511.11539",
       "ai_added": true,
-      "num": 68,
+      "num": 67,
       "repo_title": "Generalizing Fair Clustering to Multiple Groups: Algorithms and Applications"
     },
     {
@@ -1002,7 +986,7 @@
       "year": "2025",
       "url": "http://arxiv.org/abs/2511.09889",
       "ai_added": true,
-      "num": 69,
+      "num": 68,
       "repo_title": "A General Anchor-Based Framework for Scalable Fair Clustering"
     },
     {
@@ -1018,7 +1002,7 @@
       "year": "2025",
       "url": "http://arxiv.org/abs/2511.07660",
       "ai_added": true,
-      "num": 70,
+      "num": 69,
       "repo_title": "Euclidean k-center Fair Clusterings"
     },
     {
@@ -1033,23 +1017,8 @@
       "year": "2025",
       "url": "http://arxiv.org/abs/2510.06130",
       "ai_added": true,
-      "num": 71,
+      "num": 70,
       "repo_title": "Local Search-based Individually Fair Clustering with Outliers"
-    },
-    {
-      "key": "fairsumradii2025",
-      "authors": [
-        "Sina Bagheri Nezhad",
-        "Sayan Bandyapadhyay",
-        "Tianzhi Chen"
-      ],
-      "title": "Polynomial-Time Constant-Approximation for Fair Sum-of-Radii Clustering",
-      "venue": "arXiv preprint",
-      "year": "2025",
-      "url": "http://arxiv.org/abs/2504.14683",
-      "ai_added": true,
-      "num": 72,
-      "repo_title": "Polynomial-Time Constant-Approximation for Fair Sum-of-Radii Clustering"
     },
     {
       "key": "propplurality2025",
@@ -1062,25 +1031,8 @@
       "year": "2025",
       "url": "http://arxiv.org/abs/2502.10068",
       "ai_added": true,
-      "num": 73,
+      "num": 71,
       "repo_title": "Proportional Clustering, the $β$-Plurality Problem, and Metric Distortion"
-    },
-    {
-      "key": "fptminsumradii2024",
-      "authors": [
-        "Lena Carta",
-        "Lukas Drexler",
-        "Annika Hennes",
-        "Clemens Rösner",
-        "Melanie Schmidt"
-      ],
-      "title": "FPT Approximations for Fair k-Min-Sum-Radii",
-      "venue": "arXiv preprint",
-      "year": "2024",
-      "url": "http://arxiv.org/abs/2410.00598",
-      "ai_added": true,
-      "num": 74,
-      "repo_title": "FPT Approximations for Fair $k$-Min-Sum-Radii"
     },
     {
       "key": "minrepconstraints2024",
@@ -1093,7 +1045,7 @@
       "year": "2024",
       "url": "http://arxiv.org/abs/2409.02963",
       "ai_added": true,
-      "num": 75,
+      "num": 72,
       "repo_title": "Fair Clustering with Minimum Representation Constraints"
     },
     {
@@ -1109,7 +1061,7 @@
       "year": "2024",
       "url": "http://arxiv.org/abs/2401.05502",
       "ai_added": true,
-      "num": 76,
+      "num": 73,
       "repo_title": "Diversity-aware clustering: Computational Complexity and Approximation Algorithms"
     },
     {
@@ -1126,7 +1078,7 @@
       "year": "2023",
       "url": "http://arxiv.org/abs/2309.00834",
       "ai_added": true,
-      "num": 77,
+      "num": 74,
       "repo_title": "Approximating Fair $k$-Min-Sum-Radii in Euclidean Space"
     },
     {
@@ -1141,7 +1093,7 @@
       "year": "2023",
       "url": "http://arxiv.org/abs/2305.01471",
       "ai_added": true,
-      "num": 78,
+      "num": 75,
       "repo_title": "FPT Approximations for Capacitated/Fair Clustering with Outliers"
     },
     {
@@ -1157,7 +1109,7 @@
       "year": "2023",
       "url": "http://arxiv.org/abs/2304.13917",
       "ai_added": true,
-      "num": 79,
+      "num": 76,
       "repo_title": "Proportionally Representative Clustering"
     },
     {
@@ -1172,7 +1124,7 @@
       "year": "2022",
       "url": "http://arxiv.org/abs/2207.02609",
       "ai_added": true,
-      "num": 80,
+      "num": 77,
       "repo_title": "Techniques for Generalized Colorful $k$-Center Problems"
     },
     {
@@ -1187,7 +1139,7 @@
       "year": "2021",
       "url": "http://arxiv.org/abs/2112.03183",
       "ai_added": true,
-      "num": 81,
+      "num": 78,
       "repo_title": "Modification-Fair Cluster Editing"
     },
     {
@@ -1200,7 +1152,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2605.06398",
       "ai_added": true,
-      "num": 82,
+      "num": 79,
       "repo_title": "On the Parameterized Approximability of (Mergeable) Sum of Radii Clustering"
     },
     {
@@ -1221,7 +1173,7 @@
       "year": "2023",
       "url": "http://arxiv.org/abs/2304.03146",
       "ai_added": true,
-      "num": 83,
+      "num": 80,
       "repo_title": "Parameterized Approximation Schemes for Clustering with General Norm Objectives"
     },
     {
@@ -1235,7 +1187,7 @@
       "year": "2024",
       "url": "http://arxiv.org/abs/2403.10365",
       "ai_added": true,
-      "num": 84,
+      "num": 81,
       "repo_title": "Scalable Algorithms for Individual Preference Stable Clustering"
     },
     {
@@ -1253,7 +1205,7 @@
       "year": "2026",
       "url": "https://doi.org/10.1016/j.ic.2026.105457",
       "ai_added": true,
-      "num": 85,
+      "num": 82,
       "repo_title": "Parameterized approximation schemes for fair-range clustering"
     },
     {
@@ -1268,7 +1220,7 @@
       "year": "2026",
       "url": "https://doi.org/10.48550/arXiv.2601.00447",
       "ai_added": true,
-      "num": 86,
+      "num": 83,
       "repo_title": "Unifying Proportional Fairness in Centroid and Non-Centroid Clustering"
     },
     {
@@ -1283,7 +1235,7 @@
       "year": "2025",
       "url": "https://doi.org/10.18293/SEKE2025-086",
       "ai_added": true,
-      "num": 87,
+      "num": 84,
       "repo_title": "Individual Fairness in K-means Clustering: A Density-Aware Similarity Approach (S)"
     },
     {
@@ -1297,7 +1249,7 @@
       "year": "2021",
       "url": "https://arxiv.org/abs/2106.06755",
       "ai_added": true,
-      "num": 88,
+      "num": 85,
       "repo_title": "Tight fpt approximation for socially fair clustering"
     },
     {
@@ -1314,7 +1266,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2607.18119",
       "ai_added": true,
-      "num": 89,
+      "num": 86,
       "repo_title": "COVAriance-Induced Fairness Gap Penalty for Subgroup-Fair Clustering"
     },
     {
@@ -1332,7 +1284,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2607.05342",
       "ai_added": true,
-      "num": 90,
+      "num": 87,
       "repo_title": "Exact ratio preservation via outliers for fair $k$-center clustering"
     },
     {
@@ -1347,7 +1299,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2607.06709",
       "ai_added": true,
-      "num": 91,
+      "num": 88,
       "repo_title": "A scalable linear programming-based framework for data clustering"
     },
     {
@@ -1363,7 +1315,7 @@
       "year": "2026",
       "url": "https://arxiv.org/abs/2512.24934",
       "ai_added": true,
-      "num": 92,
+      "num": 89,
       "repo_title": "Fair Committee Selection under Ordinal Preferences and Limited Cardinal Information"
     },
     {
@@ -1376,7 +1328,7 @@
       "year": "2026",
       "url": "https://doi.org/10.1016/j.ic.2026.105503",
       "ai_added": true,
-      "num": 93,
+      "num": 90,
       "repo_title": "On the Hardness of Approximation of the Fair k-Center Problem"
     },
     {
@@ -1391,7 +1343,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2608.30026",
       "ai_added": true,
-      "num": 94,
+      "num": 91,
       "repo_title": "Socially Fair Clustering: Parameterized Approximation and Local Search"
     },
     {
@@ -1406,7 +1358,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2608.29097",
       "ai_added": true,
-      "num": 95,
+      "num": 92,
       "repo_title": "Optimally Selecting Representative Agents from a Metric Space"
     },
     {
@@ -1420,7 +1372,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2608.25586",
       "ai_added": true,
-      "num": 96,
+      "num": 93,
       "repo_title": "Individual Fairness in Hierarchical Clustering"
     },
     {
@@ -1433,7 +1385,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2608.16252",
       "ai_added": true,
-      "num": 97,
+      "num": 94,
       "repo_title": "Group-Fair Metric Distortion of Facility Assignment Problems"
     },
     {
@@ -1450,7 +1402,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2609.25811",
       "ai_added": true,
-      "num": 98,
+      "num": 95,
       "repo_title": "Multi-View Fair Clustering Guided by Cross-View Sensitive Information Discrepancy"
     },
     {
@@ -1466,7 +1418,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2609.07974",
       "ai_added": true,
-      "num": 99,
+      "num": 96,
       "repo_title": "A $(3+\\varepsilon)$-Approximation for Fair $k$-Means and a Matching Lower Bound"
     },
     {
@@ -1482,7 +1434,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2609.06384",
       "ai_added": true,
-      "num": 100,
+      "num": 97,
       "repo_title": "Parameterized and Streaming Algorithms for Euclidean Fair $k$-Center Clustering"
     },
     {
@@ -1495,7 +1447,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2611.40409",
       "ai_added": true,
-      "num": 101,
+      "num": 98,
       "repo_title": "Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings"
     },
     {
@@ -1510,7 +1462,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2610.20250",
       "ai_added": true,
-      "num": 102,
+      "num": 99,
       "repo_title": "Subexponential Parameterized Approximation for Group-Fair Euclidean $k$-Center"
     },
     {
@@ -1526,7 +1478,7 @@
       "year": "2026",
       "url": "https://doi.org/10.24963/IJCAI.2026/92",
       "ai_added": true,
-      "num": 103,
+      "num": 100,
       "repo_title": "Parameterized Approximation Schemes for Fair Clustering in Doubling Metrics"
     },
     {
@@ -1542,7 +1494,7 @@
       "year": "2025",
       "url": "https://doi.org/10.24963/IJCAI.2025/67",
       "ai_added": true,
-      "num": 104,
+      "num": 101,
       "repo_title": "Parameterized Approximation Algorithm for Doubly Constrained Fair Clustering"
     },
     {
@@ -1557,7 +1509,7 @@
       "year": "2026",
       "url": "https://doi.org/10.1109/TKDE.2026.3720825",
       "ai_added": true,
-      "num": 105,
+      "num": 102,
       "repo_title": "Doubly Constrained Fair Clustering for General $p$-Norms"
     },
     {
@@ -1573,7 +1525,7 @@
       "year": "2025",
       "url": "http://arxiv.org/abs/2501.17708",
       "ai_added": true,
-      "num": 106,
+      "num": 103,
       "repo_title": "Improved fixed-parameter bounds for Min-Sum-Radii and Diameters k-clustering and their fair variants"
     },
     {
@@ -1587,7 +1539,7 @@
       "year": "2026",
       "url": "https://doi.org/10.1007/978-981-95-4839-2_3",
       "ai_added": true,
-      "num": 107,
+      "num": 104,
       "repo_title": "Fair k-Center Clustering with Minimum Representation Guarantees"
     },
     {
@@ -1601,7 +1553,7 @@
       "year": "2025",
       "url": "https://doi.org/10.71448/BCDS2564-2",
       "ai_added": true,
-      "num": 108,
+      "num": 105,
       "repo_title": "Differentially Private Universal Coresets for ( α , β ) -Fair k -Median and k -Means Clustering"
     },
     {
@@ -1617,7 +1569,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2610.13717",
       "ai_added": true,
-      "num": 109,
+      "num": 106,
       "repo_title": "Machine Unlearning for Federated Socially Fair k-Means Clustering"
     },
     {
@@ -1632,7 +1584,7 @@
       "year": "2026",
       "url": "https://doi.org/10.5220/0015144800004103",
       "ai_added": true,
-      "num": 110,
+      "num": 107,
       "repo_title": "Adversarial Distance Metrics: A Threat to Fairness in Clustering-Based Decision Systems"
     },
     {
@@ -1648,7 +1600,7 @@
       "year": "2026",
       "url": "https://doi.org/10.1007/978-3-032-19096-3_20",
       "ai_added": true,
-      "num": 111,
+      "num": 108,
       "repo_title": "How Much Does Cluster Fairness Cost? A Counterfactual-Based Approach"
     },
     {
@@ -1665,7 +1617,7 @@
       "year": "2026",
       "url": "http://arxiv.org/abs/2611.23631",
       "ai_added": true,
-      "num": 112,
+      "num": 109,
       "repo_title": "FairPGT: Partitioned Graph Transformers for Dual-Level Fair Graph Clustering"
     },
     {
@@ -1681,7 +1633,7 @@
       "year": "2026",
       "url": "https://doi.org/10.1109/IJCNN69854.2026.11729035",
       "ai_added": true,
-      "num": 113,
+      "num": 110,
       "repo_title": "Fair Spectral Clustering with Multiple Sensitive Attributes via Shapley Values"
     },
     {
@@ -1697,7 +1649,7 @@
       "year": "2025",
       "url": "https://doi.org/10.1007/978-981-96-9894-3_34",
       "ai_added": true,
-      "num": 114,
+      "num": 111,
       "repo_title": "Game-Theoretic Optimization for Scale Fair Spectral Clustering"
     },
     {
@@ -1714,7 +1666,7 @@
       "year": "2025",
       "url": "https://doi.org/10.24963/IJCAI.2025/710",
       "ai_added": true,
-      "num": 115,
+      "num": 112,
       "repo_title": "Fair Incomplete Multi-View Clustering via Distribution Alignment"
     },
     {
@@ -1728,7 +1680,7 @@
       "year": "2026",
       "url": "https://doi.org/10.1007/978-3-032-05962-8_17",
       "ai_added": true,
-      "num": 116,
+      "num": 113,
       "repo_title": "Fair Associative Co-clustering"
     },
     {
@@ -1742,7 +1694,7 @@
       "year": "2026",
       "url": "https://ceur-ws.org/Vol-4182/paper68.pdf",
       "ai_added": true,
-      "num": 117,
+      "num": 114,
       "repo_title": "An Associative Approach to Fair Co-clustering"
     },
     {
@@ -1759,7 +1711,7 @@
       "year": "2025",
       "url": "https://doi.org/10.1016/J.NEUCOM.2025.130794",
       "ai_added": true,
-      "num": 118,
+      "num": 115,
       "repo_title": "Individual fair fuzzy C-means clustering via density-adaptive spectral regularization"
     },
     {
@@ -1774,7 +1726,7 @@
       "year": "2026",
       "url": "https://doi.org/10.32473/FLAIRS.39.1.141842",
       "ai_added": true,
-      "num": 119,
+      "num": 116,
       "repo_title": "A Fairness-Aware Semi-Supervised Clustering Method"
     },
     {
@@ -1791,7 +1743,7 @@
       "url": "http://arxiv.org/abs/2602.11500",
       "ai_added": true,
       "repo_title": "A Generic Framework for Fair Consensus Clustering in Streams",
-      "num": 120
+      "num": 117
     }
   ],
   "keyToNum": {
@@ -1841,79 +1793,76 @@
     "JungKL20": 44,
     "DBLP:conf/icml/KleindessnerSAM19": 45,
     "kleindessner2019fair": 46,
-    "kleindessner2019guarantees": 47,
-    "DBLP:conf/icml/KnittelSDH23": 48,
-    "DBLP:conf/nips/KnittelSDH23": 49,
-    "krishnaswamy2011matroid": 50,
-    "krishnaswamy2018constant": 51,
-    "MahabadiV20": 52,
-    "makarychev2021approximation": 53,
-    "DBLP:conf/icalp/Micha020": 54,
-    "mitchell2021algorithmic": 55,
-    "ChakrabartyN21": 56,
-    "nezhad2025polynomial": 57,
-    "nguyen2022fair": 58,
-    "rosner2018privacy": 59,
-    "DBLP:conf/waoa/0001SS19": 60,
-    "swamy2016improved": 61,
-    "tonin2025accelerating": 62,
-    "VakilianY22": 63,
-    "DBLP:conf/aistats/WangLDB23": 64,
-    "proplowerbounds2026": 65,
-    "fastfairscale2026": 66,
-    "doublyconstrained2026": 67,
-    "multigroupfair2025": 68,
-    "anchorfair2025": 69,
-    "euclideankcenterfair2025": 70,
-    "lsindivoutliers2025": 71,
-    "fairsumradii2025": 72,
-    "propplurality2025": 73,
-    "fptminsumradii2024": 74,
-    "minrepconstraints2024": 75,
-    "diversityaware2024": 76,
-    "fairminsumradiieuclid2023": 77,
-    "fptcapfairoutliers2023": 78,
-    "proprepclustering2023": 79,
-    "colorfulkcenter2022": 80,
-    "modfairclusterediting2021": 81,
-    "mergeablesumradii2026": 82,
-    "genericnormfpt2023": 83,
-    "ipstablescalable2024": 84,
-    "fairrangefpt2026": 85,
-    "unifyingprop2026": 86,
-    "densityindivkmeans2025": 87,
-    "fptsociallyfair2021": 88,
-    "lee2026covariance": 89,
-    "arutyunova2026exact": 90,
-    "khajavirad2026scalable": 91,
-    "gadekar2026fair": 92,
-    "thejaswi2026hardness": 93,
-    "anand2026socially": 94,
-    "cookson2026optimally": 95,
-    "maity2026individual": 96,
-    "voudouris2026group": 97,
-    "jiang2026multi": 98,
-    "cheng2026fair": 99,
-    "lin2026parameterized": 100,
-    "vakilian2026tight": 101,
-    "kar2026subexponential": 102,
-    "wu2026parameterized": 103,
-    "wu2025parameterized": 104,
-    "zhang2026doubly": 105,
-    "banerjee2025improved": 106,
-    "lu2026fair": 107,
-    "ahmad2025differentially": 108,
-    "reddy2026machine": 109,
-    "ahmad2026adversarial": 110,
-    "karra2026how": 111,
-    "ghodsi2026fairpgt": 112,
-    "wu2026fair": 113,
-    "li2025game": 114,
-    "wang2025fair": 115,
-    "peiretti2026fair": 116,
-    "peiretti2026associative": 117,
-    "yan2025individual": 118,
-    "maier2026fairness": 119,
-    "chakraborty2026generic": 120
+    "DBLP:conf/icml/KnittelSDH23": 47,
+    "DBLP:conf/nips/KnittelSDH23": 48,
+    "krishnaswamy2011matroid": 49,
+    "krishnaswamy2018constant": 50,
+    "MahabadiV20": 51,
+    "makarychev2021approximation": 52,
+    "DBLP:conf/icalp/Micha020": 53,
+    "mitchell2021algorithmic": 54,
+    "ChakrabartyN21": 55,
+    "nezhad2025polynomial": 56,
+    "nguyen2022fair": 57,
+    "rosner2018privacy": 58,
+    "DBLP:conf/waoa/0001SS19": 59,
+    "swamy2016improved": 60,
+    "tonin2025accelerating": 61,
+    "VakilianY22": 62,
+    "DBLP:conf/aistats/WangLDB23": 63,
+    "proplowerbounds2026": 64,
+    "fastfairscale2026": 65,
+    "doublyconstrained2026": 66,
+    "multigroupfair2025": 67,
+    "anchorfair2025": 68,
+    "euclideankcenterfair2025": 69,
+    "lsindivoutliers2025": 70,
+    "propplurality2025": 71,
+    "minrepconstraints2024": 72,
+    "diversityaware2024": 73,
+    "fairminsumradiieuclid2023": 74,
+    "fptcapfairoutliers2023": 75,
+    "proprepclustering2023": 76,
+    "colorfulkcenter2022": 77,
+    "modfairclusterediting2021": 78,
+    "mergeablesumradii2026": 79,
+    "genericnormfpt2023": 80,
+    "ipstablescalable2024": 81,
+    "fairrangefpt2026": 82,
+    "unifyingprop2026": 83,
+    "densityindivkmeans2025": 84,
+    "fptsociallyfair2021": 85,
+    "lee2026covariance": 86,
+    "arutyunova2026exact": 87,
+    "khajavirad2026scalable": 88,
+    "gadekar2026fair": 89,
+    "thejaswi2026hardness": 90,
+    "anand2026socially": 91,
+    "cookson2026optimally": 92,
+    "maity2026individual": 93,
+    "voudouris2026group": 94,
+    "jiang2026multi": 95,
+    "cheng2026fair": 96,
+    "lin2026parameterized": 97,
+    "vakilian2026tight": 98,
+    "kar2026subexponential": 99,
+    "wu2026parameterized": 100,
+    "wu2025parameterized": 101,
+    "zhang2026doubly": 102,
+    "banerjee2025improved": 103,
+    "lu2026fair": 104,
+    "ahmad2025differentially": 105,
+    "reddy2026machine": 106,
+    "ahmad2026adversarial": 107,
+    "karra2026how": 108,
+    "ghodsi2026fairpgt": 109,
+    "wu2026fair": 110,
+    "li2025game": 111,
+    "wang2025fair": 112,
+    "peiretti2026fair": 113,
+    "peiretti2026associative": 114,
+    "yan2025individual": 115,
+    "maier2026fairness": 116,
+    "chakraborty2026generic": 117
   }
 }
