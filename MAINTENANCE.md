@@ -17,7 +17,7 @@ logo.png             ← header logo
 
 scripts/
   fc_lib.py              shared helpers + the tagging taxonomy
-  discover.py            monthly: find new papers  → PR
+  discover.py            monthly: find new papers  → admin review queue
   refresh_citations.py   monthly: Google Scholar counts via SerpApi → PR
   digest.py              monthly: summary of what's awaiting you → issue
 
@@ -65,20 +65,22 @@ That's it — the cron schedules in the two workflow files do the rest.
 
 ## 3. The monthly approval routine (≈10 min)
 
-When the discovery job runs it opens a PR titled
-**"N new fair-clustering paper(s) for review"**.
+When the discovery job runs it commits the candidates straight to `main` as
+**"Discovery: queue N candidate(s) for admin review"**. Each new paper is appended
+to `data/papers.json` with `"status": "pending-review"`, which keeps it hidden
+from readers and shows it only in the site's admin **Review new papers** queue.
 
-1. Open the PR → **Files changed**. Each new paper is a JSON block appended to
-   `data/papers.json` with `"status": "pending-review"`.
-2. For each one:
-   - **Keep or drop** — delete the block if it's off-topic (the relevance gate
-     is good but not perfect).
-   - **Fix the tags** — `fairness_notion` is a single best-guess; correct it,
-     and adjust the `work_nature` array.
-   - **Write the notes** (optional but the point of the repo) — fill
-     `definition`, `contribution`, and `open_problems`.
-   - Optionally set `"status": ""` to mark it fully curated.
-3. **Merge.** The site updates within a minute or two.
+1. Open the site in admin mode → **Review new papers**.
+2. For each candidate, **Accept** (publish it and add it to the
+   survey-update queue, `survey/new_papers_queue.json`) or **Reject** (remove it
+   and blacklist it so discovery never suggests it again). The relevance gate is
+   keyword-based, so expect some off-topic hits.
+3. The decisions arrive as a pull request from the *Review candidates (admin)*
+   workflow — merge it to finalize. Fix tags / notes afterwards with
+   *Edit a paper* (section 6).
+
+If a whole source (arXiv or DBLP) fails, the run shows a **warning annotation**;
+if both fail, the run fails.
 
 User submissions from the site's *“Submit a publication”* form arrive as
 **issues** labelled `paper-submission` — triage those the same way (add the
@@ -150,7 +152,7 @@ leaves the flagged ones for you.
 
 | Job | Schedule | Output | Your action |
 |---|---|---|---|
-| Discovery (arXiv + DBLP) | 1st, 06:00 UTC | PR with new candidates | Review tags + notes, merge |
+| Discovery (arXiv + DBLP) | 1st, 06:00 UTC | candidates in the admin review queue | Accept / reject, merge the review PR |
 | Citation refresh (SerpApi/Scholar) | 1st, 06:00 UTC | PR with citation deltas | Skim, merge |
 | **Admin digest** | 2nd, 07:00 UTC | summary issue (what's awaiting you) | Read, act on links |
 | Site submissions / corrections / tag proposals | on demand (users) | GitHub issues (`needs-approval`) | Triage into `papers.json` |
@@ -209,5 +211,5 @@ required (missing `bib_entry` falls back to generated BibTeX on download).
   within days — that's why the pipeline routes through your SerpApi key.
 - **arXiv/DBLP discovery** is title+abstract keyword based; the PR gate is what
   keeps quality high. Tune the queries in `discover.py` (`ARXIV_QUERIES` /
-  `DBLP_QUERIES`) and the relevance test in `fc_lib.is_fair_clustering`.
+  `DBLP_QUERY`, a SPARQL query — dblp.org's search API is behind a bot check) and the relevance test in `fc_lib.is_fair_clustering`.
 - Scripts are **pure stdlib** — no `pip install`, fast cold starts.

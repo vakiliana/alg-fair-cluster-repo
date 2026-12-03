@@ -10,6 +10,8 @@ on:
     branches: [main]
     paths:
       - "survey/content.html"
+      - "survey/references.json"
+      - "scripts/render_pdf.js"
       - "survey.html"
       - "Fair Clustering Survey.dc.html"
       - "support.js"
@@ -22,12 +24,12 @@ jobs:
   pdf:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Install Puppeteer (bundled Chromium)
         run: npm i puppeteer@23
@@ -39,9 +41,12 @@ jobs:
         run: |
           git config user.name  "fair-clustering-bot"
           git config user.email "bot@users.noreply.github.com"
-          if ! git diff --quiet -- survey.pdf; then
-            git add survey.pdf
+          # Stage first: `git diff` ignores untracked files, so the very first
+          # survey.pdf was never detected (and never committed) before this.
+          git add survey.pdf
+          if ! git diff --cached --quiet -- survey.pdf; then
             git commit -m "Auto-build survey.pdf from HTML"
+            git pull --rebase --autostash
             git push
           else
             echo "survey.pdf unchanged."

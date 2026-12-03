@@ -10,12 +10,10 @@ theme: jekyll-theme-primer
 # Only HTML/JS/CSS/images and the data files fetched at runtime are needed.
 exclude:
   - scripts/
-  - legacy/
   - papers/
   - survey/latex/
   - conf_names.csv
   - fc_papers.csv
-  - data/papers.json.bak
   - data/scholar_authors.json
   - "Fair Clustering Repository.dc.html"
   - "Fair Clustering Survey.dc.html"

@@ -282,7 +282,9 @@
         + (isAI ? banner + '\n' : '') + body + '\n';
 
       if (html.trim() !== oldChunk.trim()) {
-        contentHtml = contentHtml.replace(oldChunk, html);
+        // Function form: a string replacement would expand `$&`, `$'`, `` $` ``
+        // in the generated HTML (e.g. "$3$&nbsp;" from math before a citation).
+        contentHtml = contentHtml.replace(oldChunk, function () { return html; });
         changed.push(sec.id);
       }
     });

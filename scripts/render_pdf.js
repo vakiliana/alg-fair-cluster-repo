@@ -46,8 +46,23 @@ function serve() {
   await page.waitForFunction(() => {
     const art = document.getElementById("article");
     return art && !art.querySelector(".loading") && document.querySelectorAll(".katex").length > 50;
-  }, { timeout: 60000 }).catch(() => {});
+  }, { timeout: 60000 }).catch(() => console.warn("Timed out waiting for full render; checking what loaded."));
   await new Promise((r) => setTimeout(r, 1500));
+
+  // Refuse to print a half-loaded page (spinner, missing refs, raw $math$).
+  const state = await page.evaluate(() => {
+    const art = document.getElementById("article");
+    return {
+      text: art ? art.textContent.length : 0,
+      loading: !!(art && art.querySelector(".loading")),
+      katex: document.querySelectorAll(".katex").length,
+      refs: document.querySelectorAll("#refs-section li").length,
+    };
+  });
+  console.log("Render state:", JSON.stringify(state));
+  if (state.loading || state.text < 5000 || state.katex === 0 || state.refs === 0) {
+    throw new Error("Survey did not finish rendering; not writing survey.pdf");
+  }
 
   await page.pdf({
     path: path.join(ROOT, "survey.pdf"),

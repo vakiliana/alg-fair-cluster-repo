@@ -1,0 +1,17 @@
+# Python / Node caches
+__pycache__/
+node_modules/
+package.json
+package-lock.json
+
+# Scratch summaries written by scripts/ (read by workflows, never committed)
+*_summary.md
+sync_warnings.md
+
+# LaTeX build output
+survey/latex/*.aux
+survey/latex/*.bbl
+survey/latex/*.blg
+survey/latex/*.log
+survey/latex/*.out
+survey/latex/*.pdf

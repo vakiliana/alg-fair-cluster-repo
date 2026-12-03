@@ -7,10 +7,9 @@ work, removes anything already in data/papers.json, auto-tags the survivors
 with heuristic fairness-notion / work-nature labels, and APPENDS them to
 data/papers.json with status="pending-review".
 
-The GitHub Actions workflow then opens a pull request. The PR diff is your
-approval queue: review each new entry, fix its tags, optionally write the
-Definition / Contribution / Open-problems notes, delete anything off-topic,
-then merge. Merging to main publishes it (status can be cleared or left).
+The GitHub Actions workflow commits the result to main. Pending papers show up
+only in the site's admin "Review new papers" queue, where each is accepted
+(published + queued for the survey) or rejected (removed + blacklisted).
 
 No third-party packages — urllib + xml/json from the stdlib only.
 Run locally with:  python scripts/discover.py

@@ -24,12 +24,13 @@ The goal is to make it easier to discover and organize research on how clusterin
 
 ## Repository Structure
 
-> Update these sections as the repository grows.
+- `index.html` – the website (reads `data/papers.json`); `survey.html` – the survey (web edition, also built to `survey.pdf`)
+- `data/` – `papers.json` (the paper database), blacklist, Scholar author ids
+- `survey/` – survey web content, references, and the LaTeX source in `survey/latex/`
+- `scripts/` and `.github/workflows/` – discovery, citation refresh, admin review, and survey build automation
+- `papers/` – the original per-paper JSON records (archive)
 
-- `papers/` – paper list, bibliographic data, and links
-- `notes/` – reading notes and summaries
-- `code/` – reference implementations (if included)
-- `data/` – datasets or links to datasets (if included)
+See [MAINTENANCE.md](MAINTENANCE.md) for how the automation works.
 
 ## How to Use This Repository
 
