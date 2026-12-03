@@ -1501,6 +1501,298 @@
       "ai_added": true,
       "num": 101,
       "repo_title": "Parameterized and Streaming Algorithms for Euclidean Fair $k$-Center Clustering"
+    },
+    {
+      "key": "vakilian2026tight",
+      "authors": [
+        "Ali Vakilian"
+      ],
+      "title": "Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2611.40409",
+      "ai_added": true,
+      "num": 102,
+      "repo_title": "Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings"
+    },
+    {
+      "key": "kar2026subexponential",
+      "authors": [
+        "Rudranarayan Kar",
+        "Diya Roy",
+        "Abhishek Sahu"
+      ],
+      "title": "Subexponential Parameterized Approximation for Group-Fair Euclidean $k$-Center",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2610.20250",
+      "ai_added": true,
+      "num": 103,
+      "repo_title": "Subexponential Parameterized Approximation for Group-Fair Euclidean $k$-Center"
+    },
+    {
+      "key": "wu2026parameterized",
+      "authors": [
+        "Xiaoliang Wu",
+        "Ting Liang",
+        "Zhize Li",
+        "Qilong Feng"
+      ],
+      "title": "Parameterized Approximation Schemes for Fair Clustering in Doubling Metrics",
+      "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+      "year": "2026",
+      "url": "https://doi.org/10.24963/IJCAI.2026/92",
+      "ai_added": true,
+      "num": 104,
+      "repo_title": "Parameterized Approximation Schemes for Fair Clustering in Doubling Metrics"
+    },
+    {
+      "key": "wu2025parameterized",
+      "authors": [
+        "Xiaoliang Wu",
+        "Qilong Feng",
+        "Junyu Huang",
+        "Jianxin Wang"
+      ],
+      "title": "Parameterized Approximation Algorithm for Doubly Constrained Fair Clustering",
+      "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+      "year": "2025",
+      "url": "https://doi.org/10.24963/IJCAI.2025/67",
+      "ai_added": true,
+      "num": 105,
+      "repo_title": "Parameterized Approximation Algorithm for Doubly Constrained Fair Clustering"
+    },
+    {
+      "key": "zhang2026doubly",
+      "authors": [
+        "Lunhao Zhang",
+        "Pengzhi Gao",
+        "Peng Zhang"
+      ],
+      "title": "Doubly Constrained Fair Clustering for General $p$-Norms",
+      "venue": "IEEE Transactions on Knowledge and Data Engineering (TKDE); conference version in COCOON",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/TKDE.2026.3720825",
+      "ai_added": true,
+      "num": 106,
+      "repo_title": "Doubly Constrained Fair Clustering for General $p$p-Norms"
+    },
+    {
+      "key": "banerjee2025improved",
+      "authors": [
+        "Sandip Banerjee",
+        "Yair Bartal",
+        "Lee-Ad Gottlieb",
+        "Alon Hovav"
+      ],
+      "title": "Improved Fixed-Parameter Bounds for Min-Sum-Radii and Diameters $k$-Clustering and Their Fair Variants",
+      "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+      "year": "2025",
+      "url": "http://arxiv.org/abs/2501.17708",
+      "ai_added": true,
+      "num": 107,
+      "repo_title": "Improved fixed-parameter bounds for Min-Sum-Radii and Diameters k-clustering and their fair variants"
+    },
+    {
+      "key": "lu2026fair",
+      "authors": [
+        "Meiyun Lu",
+        "Longkun Guo"
+      ],
+      "title": "Fair $k$-Center Clustering with Minimum Representation Guarantees",
+      "venue": "Theory and Applications of Models of Computation (TAMC)",
+      "year": "2026",
+      "url": "https://doi.org/10.1007/978-981-95-4839-2_3",
+      "ai_added": true,
+      "num": 108,
+      "repo_title": "Fair k-Center Clustering with Minimum Representation Guarantees"
+    },
+    {
+      "key": "ahmad2025differentially",
+      "authors": [
+        "Iftikhar Ahmad",
+        "Wang Zu"
+      ],
+      "title": "Differentially Private Universal Coresets for $(\\alpha,\\beta)$-Fair $k$-Median and $k$-Means Clustering",
+      "venue": "Bulletin of Computer and Data Sciences",
+      "year": "2025",
+      "url": "https://doi.org/10.71448/BCDS2564-2",
+      "ai_added": true,
+      "num": 109,
+      "repo_title": "Differentially Private Universal Coresets for ( α , β ) -Fair k -Median and k -Means Clustering"
+    },
+    {
+      "key": "reddy2026machine",
+      "authors": [
+        "Aravind Reddy",
+        "Deeraj S K",
+        "Mohd Wasif Raza",
+        "Saurav Prakash"
+      ],
+      "title": "Machine Unlearning for Federated Socially Fair $k$-Means Clustering",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2610.13717",
+      "ai_added": true,
+      "num": 110,
+      "repo_title": "Machine Unlearning for Federated Socially Fair k-Means Clustering"
+    },
+    {
+      "key": "ahmad2026adversarial",
+      "authors": [
+        "Shahzad Ahmad",
+        "Stefan Rass",
+        "Enes Sovtic"
+      ],
+      "title": "Adversarial Distance Metrics: A Threat to Fairness in Clustering-Based Decision Systems",
+      "venue": "International Conference on Security and Cryptography (SECRYPT)",
+      "year": "2026",
+      "url": "https://doi.org/10.5220/0015144800004103",
+      "ai_added": true,
+      "num": 111,
+      "repo_title": "Adversarial Distance Metrics: A Threat to Fairness in Clustering-Based Decision Systems"
+    },
+    {
+      "key": "karra2026how",
+      "authors": [
+        "Antonia Karra",
+        "Georgios Vardakas",
+        "Evaggelia Pitoura",
+        "Aristidis Likas"
+      ],
+      "title": "How Much Does Cluster Fairness Cost? A Counterfactual-Based Approach",
+      "venue": "ECML PKDD Workshops",
+      "year": "2026",
+      "url": "https://doi.org/10.1007/978-3-032-19096-3_20",
+      "ai_added": true,
+      "num": 112,
+      "repo_title": "How Much Does Cluster Fairness Cost? A Counterfactual-Based Approach"
+    },
+    {
+      "key": "ghodsi2026fairpgt",
+      "authors": [
+        "Siamak Ghodsi",
+        "Amjad Seyedi",
+        "Sahar Tahmasebi",
+        "Eirini Ntoutsi",
+        "Sören Auer"
+      ],
+      "title": "FairPGT: Partitioned Graph Transformers for Dual-Level Fair Graph Clustering",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2611.23631",
+      "ai_added": true,
+      "num": 113,
+      "repo_title": "FairPGT: Partitioned Graph Transformers for Dual-Level Fair Graph Clustering"
+    },
+    {
+      "key": "wu2026fair",
+      "authors": [
+        "Tao Wu",
+        "Zhijing Yang",
+        "Junjie Zheng",
+        "Hui Zhang"
+      ],
+      "title": "Fair Spectral Clustering with Multiple Sensitive Attributes via Shapley Values",
+      "venue": "International Joint Conference on Neural Networks (IJCNN)",
+      "year": "2026",
+      "url": "https://doi.org/10.1109/IJCNN69854.2026.11729035",
+      "ai_added": true,
+      "num": 114,
+      "repo_title": "Fair Spectral Clustering with Multiple Sensitive Attributes via Shapley Values"
+    },
+    {
+      "key": "li2025game",
+      "authors": [
+        "Yuxin Li",
+        "Zhijing Yang",
+        "Junjie Zheng",
+        "Hui Zhang"
+      ],
+      "title": "Game-Theoretic Optimization for Scale Fair Spectral Clustering",
+      "venue": "International Conference on Intelligent Computing (ICIC)",
+      "year": "2025",
+      "url": "https://doi.org/10.1007/978-981-96-9894-3_34",
+      "ai_added": true,
+      "num": 115,
+      "repo_title": "Game-Theoretic Optimization for Scale Fair Spectral Clustering"
+    },
+    {
+      "key": "wang2025fair",
+      "authors": [
+        "Qianqian Wang",
+        "Haiming Xu",
+        "Meiling Liu",
+        "Wei Feng",
+        "Xiangdong Zhang"
+      ],
+      "title": "Fair Incomplete Multi-View Clustering via Distribution Alignment",
+      "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+      "year": "2025",
+      "url": "https://doi.org/10.24963/IJCAI.2025/710",
+      "ai_added": true,
+      "num": 116,
+      "repo_title": "Fair Incomplete Multi-View Clustering via Distribution Alignment"
+    },
+    {
+      "key": "peiretti2026fair",
+      "authors": [
+        "Federico Peiretti",
+        "Ruggero G. Pensa"
+      ],
+      "title": "Fair Associative Co-clustering",
+      "venue": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD)",
+      "year": "2026",
+      "url": "https://doi.org/10.1007/978-3-032-05962-8_17",
+      "ai_added": true,
+      "num": 117,
+      "repo_title": "Fair Associative Co-clustering"
+    },
+    {
+      "key": "peiretti2026associative",
+      "authors": [
+        "Federico Peiretti",
+        "Ruggero G. Pensa"
+      ],
+      "title": "An Associative Approach to Fair Co-clustering",
+      "venue": "Italian Symposium on Advanced Database Systems (SEBD)",
+      "year": "2026",
+      "url": "https://ceur-ws.org/Vol-4182/paper68.pdf",
+      "ai_added": true,
+      "num": 118,
+      "repo_title": "An Associative Approach to Fair Co-clustering"
+    },
+    {
+      "key": "yan2025individual",
+      "authors": [
+        "Boyang Yan",
+        "Zhijing Yang",
+        "Junjie Zheng",
+        "Yiding Tang",
+        "Hui Zhang"
+      ],
+      "title": "Individual Fair Fuzzy $C$-Means Clustering via Density-Adaptive Spectral Regularization",
+      "venue": "Neurocomputing",
+      "year": "2025",
+      "url": "https://doi.org/10.1016/J.NEUCOM.2025.130794",
+      "ai_added": true,
+      "num": 119,
+      "repo_title": "Individual fair fuzzy C-means clustering via density-adaptive spectral regularization"
+    },
+    {
+      "key": "maier2026fairness",
+      "authors": [
+        "Cristina Maier",
+        "Cyrus Saadat",
+        "Dan A. Simovici"
+      ],
+      "title": "A Fairness-Aware Semi-Supervised Clustering Method",
+      "venue": "International Florida Artificial Intelligence Research Society Conference (FLAIRS)",
+      "year": "2026",
+      "url": "https://doi.org/10.32473/FLAIRS.39.1.141842",
+      "ai_added": true,
+      "num": 120,
+      "repo_title": "A Fairness-Aware Semi-Supervised Clustering Method"
     }
   ],
   "keyToNum": {
@@ -1604,6 +1896,25 @@
     "voudouris2026group": 98,
     "jiang2026multi": 99,
     "cheng2026fair": 100,
-    "lin2026parameterized": 101
+    "lin2026parameterized": 101,
+    "vakilian2026tight": 102,
+    "kar2026subexponential": 103,
+    "wu2026parameterized": 104,
+    "wu2025parameterized": 105,
+    "zhang2026doubly": 106,
+    "banerjee2025improved": 107,
+    "lu2026fair": 108,
+    "ahmad2025differentially": 109,
+    "reddy2026machine": 110,
+    "ahmad2026adversarial": 111,
+    "karra2026how": 112,
+    "ghodsi2026fairpgt": 113,
+    "wu2026fair": 114,
+    "li2025game": 115,
+    "wang2025fair": 116,
+    "peiretti2026fair": 117,
+    "peiretti2026associative": 118,
+    "yan2025individual": 119,
+    "maier2026fairness": 120
   }
 }
