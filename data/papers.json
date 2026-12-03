@@ -5802,34 +5802,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "2026-11-05",
     "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "roychowdhury2026floor",
-    "title": "Floor It, Then Fill It: Simulating Creator Ecosystems for Fair Video-Content Recommendation Systems at Billion User Scale",
-    "authors": "Sohini Roychowdhury, Long Sha, Sunand Agarwal, Payal Kamboj, Shuyang Chen, Junlin Zhang, Scott Chen, Hui Zhang",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.38155v1",
-    "pdf": "https://arxiv.org/pdf/2610.38155v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "Auhz9SCAJ_QJ",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-11-01",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "senge2026random",
@@ -5856,142 +5829,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "chen2026concurrent",
-    "title": "Concurrent Task Orchestration: Hierarchical Trusted Collaborator Group Formation for Constrained Resource Allocation",
-    "authors": "Jiazhi Chen, Xianbin Wang, Xuemin \"Sherman\" Shen",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.33295v1",
-    "pdf": "https://arxiv.org/pdf/2610.33295v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "maAYbtsmw8IJ",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "senthilkumar2026bounding",
-    "title": "Bounding Queue Waits for Fair Scheduling of Bursty HPC Workloads via Hierarchical Algorithms",
-    "authors": "Karaen Senthilkumar, Suman Raj, Maxime Gonthier, Kyle Chard, Donpaul Stephens, Ian Foster",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.32027v1",
-    "pdf": "https://arxiv.org/pdf/2610.32027v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "ZAsP4ikm5LEJ",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "curaba2026composable",
-    "title": "Composable, Knowledge-Driven Disservice Propagation for Complex Interdependent Services with a Flow-Allocation Module Validated Against Hydraulic Simulation",
-    "authors": "Cristian Curaba, Stefano Grimaz",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.26417v1",
-    "pdf": "https://arxiv.org/pdf/2610.26417v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "6APoM_e0PfEJ",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "yoshizawa2026information",
-    "title": "An Information-Geometric Framework for OCS-Reconfigurable Interconnect Topology in Large-Scale AI Clusters",
-    "authors": "Shintaro Yoshizawa",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.25173v1",
-    "pdf": "https://arxiv.org/pdf/2610.25173v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "jvZ8SUjA8psJ",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "dinu2026cortex",
-    "title": "Cortex: A Fixed-Point Theory of Governed Coding Agents - Technical Report",
-    "authors": "Marius-Constantin Dinu, Florian Zeba",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.24255v1",
-    "pdf": "https://arxiv.org/pdf/2610.24255v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "UELpnOrAcGsJ",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-11-01",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "kar2026subexponential",
@@ -6018,7 +5856,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-11-01",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "reddy2026machine",
@@ -6045,88 +5883,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "schuldt2026narrowing",
-    "title": "Narrowing down the Hubble constant value by exploiting the extended surface brightness of the supernova Refsdal host galaxy",
-    "authors": "S. Schuldt, C. Grillo, S. H. Suyu, A. Acebron, L. Bazzanini, P. Bergamini, G. Di Rosa, A. Halkola, A. Mercurio, P. Rosati",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.12595v2",
-    "pdf": "https://arxiv.org/pdf/2610.12595v2",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "2026-11-05",
-    "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "zhang2026discrete",
-    "title": "Discrete Annotation, Continuous Preference: Rethinking Supervision for Accurate and Generalizable Aesthetic Image Cropping",
-    "authors": "Ziqing Zhang, Xiao Liu, Kai Liu, Jianze Li, Weihang Zhang, Linghe Kong, Yulun Zhang",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.00582v1",
-    "pdf": "https://arxiv.org/pdf/2610.00582v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "aNCVhzzIMDYJ",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-11-01",
-    "status": "pending-review"
-  },
-  {
-    "id": "jackson2026modeling",
-    "title": "Modeling Human Behavior with Type Vectors Using AI",
-    "authors": "Matthew O. Jackson, Benjamin S. Manning, Yutong Xie, Walter Yuan, Qiaozhu Mei",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2608.18265v4",
-    "pdf": "https://arxiv.org/pdf/2608.18265v4",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "G_S3-ZFn5LAJ",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-11-01",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "vakilian2026tight",
@@ -6153,7 +5910,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "ghodsi2026fairpgt",
@@ -6180,7 +5937,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "cheng20263",
@@ -6207,250 +5964,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "cheng2026rewarding",
-    "title": "Rewarding the Heroes: Hierarchical Gradient-Based Shapley for Fair Federated Valuation",
-    "authors": "Zehua Cheng, Wei Dai, Zhipeng Wang, Jiahao Sun",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2611.40268v1",
-    "pdf": "https://arxiv.org/pdf/2611.40268v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "fakcharoenphol2026o",
-    "title": "$O(1)$-Competitive Stochastic Online Metric Matching in General Metrics",
-    "authors": "Jittat Fakcharoenphol, Pasin Manurangsi, Phanu Vajanopath",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2611.39159v1",
-    "pdf": "https://arxiv.org/pdf/2611.39159v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "casas2026cosmicjellyfish",
-    "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
-    "authors": "Santiago Casas, Sefa Pamuk, V. M. Sabarish, Ziad Sakr, Domenico Sapone, Matías Leizerovich, Noemi Frusciante, Francesco Pace, Emilio Bellini, Kazuya Koyama, Stefano Camera, Marco Raveri",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2611.38546v1",
-    "pdf": "https://arxiv.org/pdf/2611.38546v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Survey / position"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "jafta2026fairness",
-    "title": "A fairness threshold is not a portable standard: a statistical protocol for auditing algorithmic decisions about people in places",
-    "authors": "Gandhi Jafta, Inger Fabris-Rotelli, Emma Ruttkamp-Bloem, Janet van Niekerk, Iketle Maharela",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2611.37270v1",
-    "pdf": "https://arxiv.org/pdf/2611.37270v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "zhu2026feast",
-    "title": "FEAST: Fair and Efficient Adaptive Sampling for Task-Free On-Policy Learning",
-    "authors": "Yongxi Zhu, Ziyi Wang, Yichen Wu, Ruite Lu, Liao Chang, Haipeng Li, Ying Wei",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2611.33827v1",
-    "pdf": "https://arxiv.org/pdf/2611.33827v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "gong2026absolute",
-    "title": "Absolute User Fairness for a Downlink Multiuser MIMO-NOMA System",
-    "authors": "Mingyan Gong, Bin Lyu",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2611.26133v1",
-    "pdf": "https://arxiv.org/pdf/2611.26133v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "alseelawi2026qistas",
-    "title": "Qistas: A Pre-Registered, Portable Protocol for Fairness Evaluation of Large Language Models",
-    "authors": "Nawar S. Alseelawi, Mustafa S. Aljumaily",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2610.40893v1",
-    "pdf": "https://arxiv.org/pdf/2610.40893v1",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "lu2026online",
-    "title": "Online Bin Packing with Per-Bin Maximum Delay",
-    "authors": "Tianhang Lu, Runtian Ren, Shengcai Liu",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2609.29589v2",
-    "pdf": "https://arxiv.org/pdf/2609.29589v2",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "kulhandjian2026jamming",
-    "title": "Jamming-Resilient OTFS-NOMA",
-    "authors": "Michel Kulhandjian, Hovannes Kulhandjian, Theodoros A. Tsiftsis",
-    "year": 2026,
-    "venue": "arXiv",
-    "citations": 0,
-    "link": "http://arxiv.org/abs/2606.09753v2",
-    "pdf": "https://arxiv.org/pdf/2606.09753v2",
-    "bib_link": "",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "song2027bridging",
@@ -6477,34 +5991,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "li2027multiple",
-    "title": "Multiple Kernel Subspace Continual Clustering with Fairness-awareness for Multimodal Medical Data",
-    "authors": "Minghao Li, Weixuan Liang, Miaomiao Li 0001, Liyan Zhang, Huiying Xu, Huiling Chen, Xinkai Xu, Zhendong Chen, Xinzhong Zhu",
-    "year": 2027,
-    "venue": "Pattern Recognit.",
-    "citations": 0,
-    "link": "https://doi.org/10.1016/J.PATCOG.2026.114628",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/pr/LiLLZXCXCZ27",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "khazaei2026fair",
@@ -6531,88 +6018,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "li2026leveller",
-    "title": "LEVELLER: Fair Communication Scheduling via Progress-Rate Awareness in Multi-Tenant Training Clusters",
-    "authors": "Geng Li, Yang Li 0221, Mingyuan Zang, Jie Wu 0001",
-    "year": 2026,
-    "venue": "SIGCOMM",
-    "citations": 0,
-    "link": "https://doi.org/10.1145/3789240.3829174",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/sigcomm/LiLZW26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "thiede2026carbonshare",
-    "title": "CarbonShare: Carbon-Fair Allocation for Shared Clusters",
-    "authors": "John Thiede, David Irwin 0001, Prashant J. Shenoy",
-    "year": 2026,
-    "venue": "ICPE",
-    "citations": 0,
-    "link": "https://doi.org/10.1145/3777884.3796993",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/wosp/ThiedeIS26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "wang2026tensorized",
-    "title": "Tensorized Parameter-Free Multi-View Spectral Clustering Based on Fair Representation Learning",
-    "authors": "Huibing Wang, Yawei Chen, Mingze Yao, Qian Liu, Guangqi Jiang, Xianping Fu",
-    "year": 2026,
-    "venue": "IEEE Trans. Multim.",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/TMM.2026.3668481",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/tmm/WangCYLJF26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Deep / ML"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "zhang2026doubly",
@@ -6639,169 +6045,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "unknown2026flclustering",
-    "title": "FLClustering: A Fair and Robust Federated Learning Approach in Heterogeneous Environments",
-    "authors": "Li Lin 0008, Wei Shen, Chuanlan Song, Shuai Ma 0001",
-    "year": 2026,
-    "venue": "IEEE Trans. Comput. Soc. Syst.",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/TCSS.2025.3602647",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/tcss/LinSSM26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Robustness / attacks"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "zhang2026cluster",
-    "title": "Cluster-Fair-FL for Multi-Label Consumer Health Privacy-Preserving Image Analysis",
-    "authors": "Yuchen Zhang, Donghong Cai, Zahid Khan, Pengfei Chen, Adel Ammar",
-    "year": 2026,
-    "venue": "IEEE Trans. Consumer Electron.",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/TCE.2026.3658175",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/tce/ZhangCKCA26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "ortega2026environment",
-    "title": "Environment-Aware Beam Clustering and Proportional-Fair Scheduling Using a Radio-Frequency Digital Twin",
-    "authors": "Andrés Ortega, Narcis Cardona",
-    "year": 2026,
-    "venue": "PIMRC",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/PIMRC69400.2026.11711794",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/pimrc/OrtegaC26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Proportional / core",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "weng2026privacy",
-    "title": "Privacy-Preserving Distributed Event-Triggered Regulation of Heterogeneous Inverter Air Conditioner Clusters for Fair Demand Response",
-    "authors": "Shengxuan Weng, Shichao Xu, Jianbo Chen, Dong Yue 0001",
-    "year": 2026,
-    "venue": "IEEE Internet Things J.",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/JIOT.2026.3710727",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/iotj/WengXCY26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "unknown2026hfed",
-    "title": "HFed-CMS: Cluster-Based Hierarchical Federated Multitask Learning With Fair Edge Node Selection",
-    "authors": "Peng Wang 0213, Jiayi Liu, Youquan Xian, Kaichen Peng, Peng Liu 0044, Xianxian Li",
-    "year": 2026,
-    "venue": "IEEE Internet Things J.",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/JIOT.2026.3661124",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/iotj/WangLXPLL26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "kitharidis2026visual",
-    "title": "Visual Model Selection using Feature Importance Clusters in Fairness-Performance Similarity Optimized Space",
-    "authors": "Sofoklis Kitharidis, Cor J. Veenman, Thomas Bäck, Niki van Stein",
-    "year": 2026,
-    "venue": "AEQUITAS@ECAI",
-    "citations": 0,
-    "link": "https://ceur-ws.org/Vol-4147/paper11.pdf",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/aequitas/KitharidisVBS25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Deep / ML"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "maier2026fairness",
@@ -6828,7 +6072,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "wu2026parameterized",
@@ -6855,7 +6099,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "zhang2026doublya",
@@ -6882,7 +6126,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "xi2026deepplus",
@@ -6909,7 +6153,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "lu2026fair",
@@ -6937,7 +6181,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "wu2026fair",
@@ -6964,7 +6208,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "karra2026how",
@@ -6991,7 +6235,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "peiretti2026fair",
@@ -7018,7 +6262,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "adouani2026fair",
@@ -7046,7 +6290,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "peiretti2026associative",
@@ -7073,61 +6317,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "qian2026improving",
-    "title": "Improving Individual Fairness in Gaussian Mixture Clustering",
-    "authors": "Chuan Qian, Zhijing Yang 0002, Hui Zhang 0055",
-    "year": 2026,
-    "venue": "IJCNN",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/IJCNN69854.2026.11729036",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/ijcnn/QianYZ26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Individual fairness",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "li2026c",
-    "title": "C-SHIFT: Efficient Cluster-based Model Fairness Control under Data Drift",
-    "authors": "Yijie Li, Huiping Chen, Paolo Missier",
-    "year": 2026,
-    "venue": "EDBT",
-    "citations": 0,
-    "link": "https://doi.org/10.48786/EDBT.2026.26",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/edbt/LiCM26",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "unknown2026adversarial",
@@ -7154,7 +6344,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "shah2026enhancing",
@@ -7181,34 +6371,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "lee2026when",
-    "title": "When Do Simple Methods Suffice? Fair Baselines for Denoising, Trace Quality Control, and Acoustic-Texture Clustering of Chirp Sub-Bottom Profiler Data",
-    "authors": "Ganghoon Lee, Young-Jun Kim, Junseok Kwon",
-    "year": 2026,
-    "venue": "IEEE Access",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/ACCESS.2026.3748171",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/access/LeeKK26a",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "ahmad2025differentially",
@@ -7235,170 +6398,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "gao2025bridging",
-    "title": "Bridging Fairness and Efficiency in Conformal Inference: A Surrogate-Assisted Group-Clustered Approach",
-    "authors": "Chenyin Gao, Peter B. Gilbert, Larry Han",
-    "year": 2025,
-    "venue": "ICML",
-    "citations": 0,
-    "link": "https://proceedings.mlr.press/v267/gao25c.html",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/icml/GaoGH25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "mo2025fast",
-    "title": "Fast and Fair Training for Deep Learning in Heterogeneous GPU Clusters",
-    "authors": "Zizhao Mo, Huanle Xu, Wing Cheong Lau",
-    "year": 2025,
-    "venue": "ICS",
-    "citations": 0,
-    "link": "https://doi.org/10.1145/3721145.3728488",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/ics/MoXL25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Deep / ML",
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "song2025energy",
-    "title": "Energy-Efficient Trajectory Design and Unsupervised Clustering for AAV-Aided Fair Data Collections With Dense Ground Users",
-    "authors": "Dan Song, Xiangping Bryce Zhai, Xin Liu 0009, Zhiquan Liu 0001, Chee Wei Tan 0001, Congduan Li",
-    "year": 2025,
-    "venue": "IEEE Internet Things J.",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/JIOT.2025.3569270",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/iotj/SongZLLTL25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "virvou2025requirements",
-    "title": "Requirements for Fair and Trustworthy AI: Overcoming Clustering and Stereotype Bias Through Individualized User Modeling",
-    "authors": "Maria Virvou, George A. Tsihrintzis",
-    "year": 2025,
-    "venue": "IISA",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/IISA66859.2025.11311203",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/iisa/VirvouT25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Individual fairness",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "du2025efficiency",
-    "title": "Efficiency Optimization Under Spatiotemporal Sharing Fairness for Deep Learning Workloads in Heterogeneous GPU Clusters",
-    "authors": "Chunhong Du, Mengyu Shi, Shanjiang Tang, Jianhang Tang, Ce Yu, Jian Xiao 0001, Chao Sun 0008, Bin Yang 0043",
-    "year": 2025,
-    "venue": "ICPADS",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/ICPADS67057.2025.11323066",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/icpads/DuSTTYXSY25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Deep / ML"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "jiang2025dike",
-    "title": "Dike: Enhancing Fairness and Efficiency in GPU Clusters for Deep Learning",
-    "authors": "Bingting Jiang, Jing Yao, Heyi Mu, Xin Su 0001, Zhuo Tang",
-    "year": 2025,
-    "venue": "ICASSP",
-    "citations": 0,
-    "link": "https://doi.org/10.1109/ICASSP49660.2025.10890635",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/icassp/JiangYM0T25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Deep / ML"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "yan2025individual",
@@ -7425,7 +6425,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "li2025game",
@@ -7452,7 +6452,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "bandyapadhyay2025constant",
@@ -7479,34 +6479,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "masarik2025fair",
-    "title": "Fair Vertex Problems Parameterized by Cluster Vertex Deletion",
-    "authors": "Tomás Masarík, Jedrzej Olkowski, Anna Zych-Pawlewicz",
-    "year": 2025,
-    "venue": "CoRR",
-    "citations": 0,
-    "link": "https://doi.org/10.48550/ARXIV.2502.01400",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/corr/abs-2502-01400",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "banerjee2025improved",
@@ -7533,34 +6506,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "fang2025fairfed",
-    "title": "FairFed++: Closing the Fairness Gap in Federated Learning Through Self-Evolving Clustered Optimization",
-    "authors": "Zhixiang Fang, Baoyao Yang, Weide Zhan, Yanchao Tang, Yiqun Zhang 0006",
-    "year": 2025,
-    "venue": "ECAI",
-    "citations": 0,
-    "link": "https://doi.org/10.3233/FAIA250940",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/conf/ecai/FangYZTZ25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "unknown2025fair",
@@ -7587,7 +6533,7 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   },
   {
     "id": "wu2025parameterized",
@@ -7615,60 +6561,6 @@
     "possible_duplicate_of": "",
     "citations_updated": "",
     "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "wu2025cooperative",
-    "title": "Cooperative UAV Clustering for Fair Coverage of Communication Regions",
-    "authors": "Jiehong Wu, Linpeng Gu, Zhongli Jia, Jinsong Wu 0001",
-    "year": 2025,
-    "venue": "Intell. Converged Networks",
-    "citations": 0,
-    "link": "https://doi.org/10.23919/ICN.2025.0001",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/icn/WuGJW25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
-  },
-  {
-    "id": "kresan2025software",
-    "title": "Software Infrastructure for the fully containerized Cluster at GSI/FAIR",
-    "authors": "Dmytro Kresan, Mohammad Al-Turany, Denis Bertini, Matteo Dessalvi, Raffaele Grosso, Denis Klein, Matthias Kretz, Victor Penso, Christian Tacke",
-    "year": 2025,
-    "venue": "Electron. Commun. Eur. Assoc. Softw. Sci. Technol.",
-    "citations": 0,
-    "link": "https://doi.org/10.14279/ECEASST.V85.2704",
-    "pdf": "",
-    "bib_link": "https://dblp.org/rec/journals/eceasst/KresanABDGKKPT25",
-    "bib_entry": "",
-    "scholar_id": "",
-    "fairness_notion": "Group fairness (balance)",
-    "work_nature": [
-      "Algorithms / systems"
-    ],
-    "tags": [],
-    "definition": "",
-    "contribution": "",
-    "open_problems": [],
-    "ai_labeled": true,
-    "ai_notes": false,
-    "possible_duplicate_of": "",
-    "citations_updated": "",
-    "added": "2026-12-03",
-    "status": "pending-review"
+    "status": ""
   }
 ]
