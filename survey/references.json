@@ -1316,6 +1316,191 @@
       "ai_added": true,
       "num": 89,
       "repo_title": "Tight fpt approximation for socially fair clustering"
+    },
+    {
+      "key": "lee2026covariance",
+      "authors": [
+        "Kyungseon Lee",
+        "Hankyo Jeong",
+        "Kunwoong Kim",
+        "Kwanho Lee",
+        "Yongdai Kim"
+      ],
+      "title": "COVAriance-Induced Fairness Gap Penalty for Subgroup-Fair Clustering",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2607.18119",
+      "ai_added": true,
+      "num": 90,
+      "repo_title": "COVAriance-Induced Fairness Gap Penalty for Subgroup-Fair Clustering"
+    },
+    {
+      "key": "arutyunova2026exact",
+      "authors": [
+        "Anna Arutyunova",
+        "Irina Fast",
+        "Annika Hennes",
+        "Carsten Krollmann",
+        "Daniel R. Schmidt",
+        "Melanie Schmidt"
+      ],
+      "title": "Exact Ratio Preservation via Outliers for Fair $k$-Center Clustering",
+      "venue": "European Symposium on Algorithms (ESA)",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2607.05342",
+      "ai_added": true,
+      "num": 91,
+      "repo_title": "Exact ratio preservation via outliers for fair $k$-center clustering"
+    },
+    {
+      "key": "khajavirad2026scalable",
+      "authors": [
+        "Aida Khajavirad",
+        "Huanwen Shen",
+        "Yakun Wang"
+      ],
+      "title": "A Scalable Linear Programming-Based Framework for Data Clustering",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2607.06709",
+      "ai_added": true,
+      "num": 92,
+      "repo_title": "A scalable linear programming-based framework for data clustering"
+    },
+    {
+      "key": "gadekar2026fair",
+      "authors": [
+        "Ameet Gadekar",
+        "Aristides Gionis",
+        "Suhas Thejaswi",
+        "Sijing Tu"
+      ],
+      "title": "Fair Committee Selection under Ordinal Preferences and Limited Cardinal Information",
+      "venue": "International Conference on Autonomous Agents and Multiagent Systems (AAMAS), extended abstract",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2512.24934",
+      "ai_added": true,
+      "num": 93,
+      "repo_title": "Fair Committee Selection under Ordinal Preferences and Limited Cardinal Information"
+    },
+    {
+      "key": "thejaswi2026hardness",
+      "authors": [
+        "Suhas Thejaswi"
+      ],
+      "title": "On the Hardness of Approximation of the Fair $k$-Center Problem",
+      "venue": "Information and Computation",
+      "year": "2026",
+      "url": "https://doi.org/10.1016/j.ic.2026.105503",
+      "ai_added": true,
+      "num": 94,
+      "repo_title": "On the Hardness of Approximation of the Fair k-Center Problem"
+    },
+    {
+      "key": "anand2026socially",
+      "authors": [
+        "Aditya Anand",
+        "Yury Makarychev",
+        "Liren Shan"
+      ],
+      "title": "Socially Fair Clustering: Parameterized Approximation and Local Search",
+      "venue": "Approximation, Randomization, and Combinatorial Optimization (APPROX)",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2608.30026",
+      "ai_added": true,
+      "num": 95,
+      "repo_title": "Socially Fair Clustering: Parameterized Approximation and Local Search"
+    },
+    {
+      "key": "cookson2026optimally",
+      "authors": [
+        "Benjamin Cookson",
+        "Eva Deltl",
+        "Yeeseok Oh"
+      ],
+      "title": "Optimally Selecting Representative Agents from a Metric Space",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2608.29097",
+      "ai_added": true,
+      "num": 96,
+      "repo_title": "Optimally Selecting Representative Agents from a Metric Space"
+    },
+    {
+      "key": "maity2026individual",
+      "authors": [
+        "Binita Maity",
+        "Shrutimoy Das"
+      ],
+      "title": "Individual Fairness in Hierarchical Clustering",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2608.25586",
+      "ai_added": true,
+      "num": 97,
+      "repo_title": "Individual Fairness in Hierarchical Clustering"
+    },
+    {
+      "key": "voudouris2026group",
+      "authors": [
+        "Alexandros A. Voudouris"
+      ],
+      "title": "Group-Fair Metric Distortion of Facility Assignment Problems",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2608.16252",
+      "ai_added": true,
+      "num": 98,
+      "repo_title": "Group-Fair Metric Distortion of Facility Assignment Problems"
+    },
+    {
+      "key": "jiang2026multi",
+      "authors": [
+        "Mudi Jiang",
+        "Jiahui Zhou",
+        "Xinying Liu",
+        "Zengyou He",
+        "Zhikui Chen"
+      ],
+      "title": "Multi-View Fair Clustering Guided by Cross-View Sensitive Information Discrepancy",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2609.25811",
+      "ai_added": true,
+      "num": 99,
+      "repo_title": "Multi-View Fair Clustering Guided by Cross-View Sensitive Information Discrepancy"
+    },
+    {
+      "key": "cheng2026fair",
+      "authors": [
+        "Kangke Cheng",
+        "Guanlin Mo",
+        "Shihong Song",
+        "Hu Ding"
+      ],
+      "title": "A $(3+\\varepsilon)$-Approximation for Fair $k$-Means and a Matching Lower Bound",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2609.07974",
+      "ai_added": true,
+      "num": 100,
+      "repo_title": "A Sub-4 Approximation for Fair $k$-Means"
+    },
+    {
+      "key": "lin2026parameterized",
+      "authors": [
+        "Zeyu Lin",
+        "Chaoqi Jia",
+        "Longkun Guo",
+        "Chao Chen"
+      ],
+      "title": "Parameterized and Streaming Algorithms for Euclidean Fair $k$-Center Clustering",
+      "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+      "year": "2026",
+      "url": "http://arxiv.org/abs/2609.06384",
+      "ai_added": true,
+      "num": 101,
+      "repo_title": "Parameterized and Streaming Algorithms for Euclidean Fair $k$-Center Clustering"
     }
   ],
   "keyToNum": {
@@ -1407,6 +1592,18 @@
     "fairrangefpt2026": 86,
     "unifyingprop2026": 87,
     "densityindivkmeans2025": 88,
-    "fptsociallyfair2021": 89
+    "fptsociallyfair2021": 89,
+    "lee2026covariance": 90,
+    "arutyunova2026exact": 91,
+    "khajavirad2026scalable": 92,
+    "gadekar2026fair": 93,
+    "thejaswi2026hardness": 94,
+    "anand2026socially": 95,
+    "cookson2026optimally": 96,
+    "maity2026individual": 97,
+    "voudouris2026group": 98,
+    "jiang2026multi": 99,
+    "cheng2026fair": 100,
+    "lin2026parameterized": 101
   }
 }
