@@ -1484,7 +1484,7 @@
       "url": "http://arxiv.org/abs/2609.07974",
       "ai_added": true,
       "num": 100,
-      "repo_title": "A Sub-4 Approximation for Fair $k$-Means"
+      "repo_title": "A $(3+\\varepsilon)$-Approximation for Fair $k$-Means and a Matching Lower Bound"
     },
     {
       "key": "lin2026parameterized",
@@ -1575,7 +1575,7 @@
       "url": "https://doi.org/10.1109/TKDE.2026.3720825",
       "ai_added": true,
       "num": 106,
-      "repo_title": "Doubly Constrained Fair Clustering for General $p$p-Norms"
+      "repo_title": "Doubly Constrained Fair Clustering for General $p$-Norms"
     },
     {
       "key": "banerjee2025improved",
