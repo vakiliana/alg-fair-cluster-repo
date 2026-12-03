@@ -38,10 +38,9 @@ ARXIV_QUERIES = [
     'all:"socially fair" AND all:"clustering"',
     'all:"individual fairness" AND all:"clustering"',
 ]
-DBLP_QUERIES = ["fair clustering", "fairness clustering", "socially fair clustering"]
 
 ARXIV_MAX = 60
-DBLP_MAX = 60
+DBLP_MAX = 200
 
 
 def fetch(url, timeout=40):
@@ -54,7 +53,7 @@ def fetch(url, timeout=40):
 # arXiv  (Atom API)
 # --------------------------------------------------------------------------
 def search_arxiv():
-    out = []
+    out, ok = [], 0
     ns = {"a": "http://www.w3.org/2005/Atom"}
     for q in ARXIV_QUERIES:
         url = ("http://export.arxiv.org/api/query?search_query="
@@ -65,7 +64,12 @@ def search_arxiv():
         except Exception as e:
             print(f"  arXiv query failed ({q}): {e}", file=sys.stderr)
             continue
-        root = ET.fromstring(xml)
+        try:
+            root = ET.fromstring(xml)
+        except ET.ParseError as e:
+            print(f"  arXiv returned unparseable XML ({q}): {e}", file=sys.stderr)
+            continue
+        ok += 1
         for e in root.findall("a:entry", ns):
             title = " ".join((e.find("a:title", ns).text or "").split())
             summary = " ".join((e.find("a:summary", ns).text or "").split())
@@ -83,40 +87,63 @@ def search_arxiv():
             out.append(dict(id=arxiv_id, title=title, authors=authors, year=year,
                             venue="arXiv", link=arxiv_url, pdf=pdf, bib_link=""))
         time.sleep(3)  # be polite to arXiv
-    return out
+    return out if ok else None
 
 
 # --------------------------------------------------------------------------
-# DBLP  (JSON API)
+# DBLP  (SPARQL endpoint)
 # --------------------------------------------------------------------------
+# dblp.org's search API (/search/publ/api) now sits behind a bot challenge and
+# returns an HTML page instead of JSON, so we query DBLP's public SPARQL
+# endpoint instead. Records keep the same dblp.org/rec/<key> identifiers.
+DBLP_SPARQL = "https://sparql.dblp.org/sparql"
+DBLP_QUERY = """PREFIX dblp: <https://dblp.org/rdf/schema#>
+SELECT ?pub ?title ?year ?venue ?ee
+       (GROUP_CONCAT(CONCAT(STR(?ord), "|", ?aname); separator="\\t") AS ?authors)
+WHERE {
+  ?pub dblp:title ?title ; dblp:yearOfPublication ?year .
+  FILTER(?year >= "%(since)d"^^<http://www.w3.org/2001/XMLSchema#gYear>)
+  FILTER(CONTAINS(LCASE(?title), "fair") && CONTAINS(LCASE(?title), "cluster"))
+  OPTIONAL { ?pub dblp:publishedIn ?venue }
+  OPTIONAL { ?pub dblp:primaryDocumentPage ?ee }
+  OPTIONAL { ?pub dblp:hasSignature ?sig .
+             ?sig dblp:signatureOrdinal ?ord ; dblp:signatureDblpName ?aname }
+}
+GROUP BY ?pub ?title ?year ?venue ?ee
+ORDER BY DESC(?year)
+LIMIT %(limit)d"""
+
+
 def search_dblp():
+    since = datetime.date.today().year - 1
+    query = DBLP_QUERY % {"since": since, "limit": DBLP_MAX}
+    url = DBLP_SPARQL + "?" + urllib.parse.urlencode({"query": query})
+    req = urllib.request.Request(
+        url, headers={**UA, "Accept": "application/sparql-results+json"})
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            data = json.loads(r.read().decode("utf-8", "replace"))
+    except Exception as e:
+        print(f"  DBLP SPARQL query failed: {e}", file=sys.stderr)
+        return None
     out = []
-    for q in DBLP_QUERIES:
-        url = ("https://dblp.org/search/publ/api?q="
-               + urllib.parse.quote(q) + f"&format=json&h={DBLP_MAX}")
-        try:
-            data = json.loads(fetch(url))
-        except Exception as e:
-            print(f"  DBLP query failed ({q}): {e}", file=sys.stderr)
+    for row in data.get("results", {}).get("bindings", []):
+        v = {k: b.get("value", "") for k, b in row.items()}
+        title = " ".join(v.get("title", "").rstrip(".").split())
+        if not is_fair_clustering(title):
             continue
-        hits = (((data or {}).get("result") or {}).get("hits") or {}).get("hit") or []
-        for h in hits:
-            info = h.get("info", {})
-            title = " ".join((info.get("title") or "").rstrip(".").split())
-            if not is_fair_clustering(title):
-                continue
-            authors_field = (info.get("authors") or {}).get("author") or []
-            if isinstance(authors_field, dict):
-                authors_field = [authors_field]
-            authors = ", ".join(a.get("text", "") if isinstance(a, dict) else str(a) for a in authors_field)
-            year = int(info["year"]) if info.get("year", "").isdigit() else None
-            key = info.get("key", "")          # e.g. conf/nips/Foo24
-            short = key.split("/")[-1] if key else normalize_title(title)[:32]
-            bib_link = f"https://dblp.org/rec/{key}" if key else ""
-            out.append(dict(id=short, title=title, authors=authors, year=year,
-                            venue=info.get("venue", ""), link=info.get("ee", ""),
-                            pdf="", bib_link=bib_link))
-        time.sleep(2)
+        signed = []
+        for s in filter(None, v.get("authors", "").split("\t")):
+            ord_, _, name = s.partition("|")
+            signed.append((int(ord_) if ord_.isdigit() else 0, name))
+        authors = ", ".join(name for _, name in sorted(signed))
+        year = int(v["year"][:4]) if v.get("year", "")[:4].isdigit() else None
+        pub = v.get("pub", "")             # https://dblp.org/rec/conf/nips/Foo24
+        key = pub.split("/rec/", 1)[1] if "/rec/" in pub else ""
+        short = key.split("/")[-1] if key else normalize_title(title)[:32]
+        out.append(dict(id=short, title=title, authors=authors, year=year,
+                        venue=v.get("venue", ""), link=v.get("ee", ""),
+                        pdf="", bib_link=pub if key else ""))
     return out
 
 
@@ -126,8 +153,19 @@ def main():
     blacklist = load_blacklist()
     today = datetime.date.today().isoformat()
 
-    candidates = search_arxiv() + search_dblp()
+    candidates, failed = [], []
+    for name, search in (("arXiv", search_arxiv), ("DBLP", search_dblp)):
+        found = search()
+        if found is None:
+            failed.append(name)
+            # Surface as a warning annotation on the Actions run.
+            print(f"::warning::{name} search failed entirely; no candidates from {name} this run.")
+            continue
+        print(f"  {name}: {len(found)} relevant candidate(s).")
+        candidates += found
     print(f"Fetched {len(candidates)} raw candidates from arXiv + DBLP.")
+    if len(failed) == 2:
+        sys.exit("Every source failed; nothing scanned.")
 
     added, blocked, dup_flagged = [], [], []
     local_seen = set(seen.keys())
