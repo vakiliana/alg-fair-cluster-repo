@@ -1744,6 +1744,165 @@
       "ai_added": true,
       "repo_title": "A Generic Framework for Fair Consensus Clustering in Streams",
       "num": 117
+    },
+    {
+      "key": "gadekar2025fair",
+      "authors": [
+        "Ameet Gadekar",
+        "Aristides Gionis",
+        "Suhas Thejaswi"
+      ],
+      "title": "Fair clustering for data summarization: Improved approximation algorithms and complexity insights",
+      "venue": "The Web Conference (WWW)",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2410.12913",
+      "ai_added": true,
+      "repo_title": "Fair clustering for data summarization: Improved approximation algorithms and complexity insights",
+      "num": 118
+    },
+    {
+      "key": "gadekar2025capacitated",
+      "authors": [
+        "Ameet Gadekar",
+        "Suhas Thejaswi"
+      ],
+      "title": "Capacitated Fair-Range Clustering: Hardness and Approximation Algorithms",
+      "venue": "arXiv preprint",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2505.15905",
+      "ai_added": true,
+      "repo_title": "Capacitated Fair-Range Clustering: Hardness and Approximation Algorithms",
+      "num": 119
+    },
+    {
+      "key": "zhang2024towards",
+      "authors": [
+        "Zhen Zhang",
+        "Junfeng Yang",
+        "Limei Liu",
+        "Xuesong Xu",
+        "Guozhen Rong",
+        "Qilong Feng"
+      ],
+      "title": "Towards a theoretical understanding of why local search works for clustering with fair-center representation",
+      "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+      "year": "2024",
+      "url": "https://doi.org/10.1609/aaai.v38i15.29638",
+      "ai_added": true,
+      "repo_title": "Towards a theoretical understanding of why local search works for clustering with fair-center representation",
+      "num": 120
+    },
+    {
+      "key": "guo2026improved",
+      "authors": [
+        "Longkun Guo",
+        "Zeyu Lin",
+        "Chaoqi Jia",
+        "Chao Chen"
+      ],
+      "title": "Improved Streaming Algorithm for Fair k-Center Clustering",
+      "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2510.05937",
+      "ai_added": true,
+      "repo_title": "Improved Streaming Algorithm for Fair k-Center Clustering",
+      "num": 121
+    },
+    {
+      "key": "guo2026fair",
+      "authors": [
+        "Longkun Guo",
+        "Chaoqi Jia",
+        "Chao Chen"
+      ],
+      "title": "Fair k-Center Clustering on Massive Social Network Data Streams",
+      "venue": "The Web Conference (WWW)",
+      "year": "2026",
+      "url": "https://doi.org/10.1145/3774904.3792450",
+      "ai_added": true,
+      "repo_title": "Fair k-Center Clustering on Massive Social Network Data Streams",
+      "num": 122
+    },
+    {
+      "key": "ceccarello2025fair",
+      "authors": [
+        "Matteo Ceccarello",
+        "Andrea Pietracaprina",
+        "Geppino Pucci",
+        "Francesco Visonà"
+      ],
+      "title": "Fair center clustering in sliding windows",
+      "venue": "arXiv preprint",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2503.05260",
+      "ai_added": true,
+      "repo_title": "Fair center clustering in sliding windows",
+      "num": 123
+    },
+    {
+      "key": "ceccarello2024fast",
+      "authors": [
+        "Matteo Ceccarello",
+        "Andrea Pietracaprina",
+        "Geppino Pucci"
+      ],
+      "title": "Fast and accurate fair $k$-center clustering in doubling metrics",
+      "venue": "The Web Conference (WWW)",
+      "year": "2024",
+      "url": "https://doi.org/10.1145/3589334.3645568",
+      "ai_added": true,
+      "repo_title": "Fast and accurate fair $k$-center clustering in doubling metrics",
+      "num": 124
+    },
+    {
+      "key": "wu2024new",
+      "authors": [
+        "Xiaoliang Wu",
+        "Qilong Feng",
+        "Ziyun Huang",
+        "Jinhui Xu",
+        "Jianxin Wang"
+      ],
+      "title": "New algorithms for distributed fair $k$-center clustering: almost accurate as sequential algorithms",
+      "venue": "International Conference on Autonomous Agents and Multiagent Systems (AAMAS)",
+      "year": "2024",
+      "url": "https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2024/pdfs/p1938.pdf",
+      "ai_added": true,
+      "repo_title": "New algorithms for distributed fair $k$-center clustering: almost accurate as sequential algorithms",
+      "num": 125
+    },
+    {
+      "key": "braverman2025relative",
+      "authors": [
+        "Vladimir Braverman",
+        "Prathamesh Dharangutte",
+        "Shaofeng H.-C. Jiang",
+        "Hoai-An Nguyen",
+        "Chen Wang",
+        "Yubo Zhang",
+        "Samson Zhou"
+      ],
+      "title": "Relative Error Fair Clustering in the Weak-Strong Oracle Model",
+      "venue": "arXiv preprint",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2506.12287",
+      "ai_added": true,
+      "repo_title": "Relative Error Fair Clustering in the Weak-Strong Oracle Model",
+      "num": 126
+    },
+    {
+      "key": "munagala2024individual",
+      "authors": [
+        "Kamesh Munagala",
+        "Govind S. Sankar"
+      ],
+      "title": "Individual Fairness in Graph Decomposition",
+      "venue": "arXiv preprint",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2406.00213",
+      "ai_added": true,
+      "repo_title": "Individual Fairness in Graph Decomposition",
+      "num": 127
     }
   ],
   "keyToNum": {
@@ -1863,6 +2022,16 @@
     "peiretti2026associative": 114,
     "yan2025individual": 115,
     "maier2026fairness": 116,
-    "chakraborty2026generic": 117
+    "chakraborty2026generic": 117,
+    "gadekar2025fair": 118,
+    "gadekar2025capacitated": 119,
+    "zhang2024towards": 120,
+    "guo2026improved": 121,
+    "guo2026fair": 122,
+    "ceccarello2025fair": 123,
+    "ceccarello2024fast": 124,
+    "wu2024new": 125,
+    "braverman2025relative": 126,
+    "munagala2024individual": 127
   }
 }
