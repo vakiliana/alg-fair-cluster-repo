@@ -1,1 +1,176 @@
-[]
+[
+  {
+    "id": "cheng2026tight",
+    "title": "A Tight 3-Approximation for Fair $k$-Means",
+    "link": "http://arxiv.org/abs/2609.07974v2",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "senge2026random",
+    "title": "Random Centres and the $\\varepsilon$-Dependence of Constant-Round Planar Domination",
+    "link": "http://arxiv.org/abs/2610.38020v1",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "kar2026subexponential",
+    "title": "Subexponential Parameterized Approximation for Group-Fair Euclidean $k$-Center",
+    "link": "http://arxiv.org/abs/2610.20250v1",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "reddy2026machine",
+    "title": "Machine Unlearning for Federated Socially Fair k-Means Clustering",
+    "link": "http://arxiv.org/abs/2610.13717v1",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "vakilian2026tight",
+    "title": "Tight Approximations for Pairwise Fair Clustering via Scalar Repair on Tree Embeddings",
+    "link": "http://arxiv.org/abs/2611.40409v1",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "ghodsi2026fairpgt",
+    "title": "FairPGT: Partitioned Graph Transformers for Dual-Level Fair Graph Clustering",
+    "link": "http://arxiv.org/abs/2611.23631v1",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "cheng20263",
+    "title": "A $(3+ε)$-Approximation for Fair $k$-Means and a Matching Lower Bound",
+    "link": "http://arxiv.org/abs/2609.07974v3",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "song2027bridging",
+    "title": "Bridging structural position and behavioral heterogeneity: A clustering and variable-cost based fair consensus framework for LSGDM",
+    "link": "https://doi.org/10.1016/J.INS.2026.124320",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "khazaei2026fair",
+    "title": "Fair Effect of Explicit and Implicit Contents of Data Structure in Graph Clustering",
+    "link": "https://doi.org/10.1142/S0219649225501175",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "zhang2026doubly",
+    "title": "Doubly Constrained Fair Clustering for General $p$p-Norms",
+    "link": "https://doi.org/10.1109/TKDE.2026.3720825",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "maier2026fairness",
+    "title": "A Fairness-Aware Semi-Supervised Clustering Method",
+    "link": "https://doi.org/10.32473/FLAIRS.39.1.141842",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "wu2026parameterized",
+    "title": "Parameterized Approximation Schemes for Fair Clustering in Doubling Metrics",
+    "link": "https://doi.org/10.24963/IJCAI.2026/92",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "zhang2026doublya",
+    "title": "Doubly Constrained Fair Clustering for General p-Norms",
+    "link": "https://doi.org/10.1007/978-981-95-0215-8_8",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "xi2026deepplus",
+    "title": "DeepPlus: An adaptive deadline and fairness aware scheduler for accelerating mixed deep learning training and inference workloads in GPU cluster",
+    "link": "https://doi.org/10.1016/J.COMNET.2025.111883",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "lu2026fair",
+    "title": "Fair k-Center Clustering with Minimum Representation Guarantees",
+    "link": "https://doi.org/10.1007/978-981-95-4839-2_3",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "wu2026fair",
+    "title": "Fair Spectral Clustering with Multiple Sensitive Attributes via Shapley Values",
+    "link": "https://doi.org/10.1109/IJCNN69854.2026.11729035",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "karra2026how",
+    "title": "How Much Does Cluster Fairness Cost? A Counterfactual-Based Approach",
+    "link": "https://doi.org/10.1007/978-3-032-19096-3_20",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "peiretti2026fair",
+    "title": "Fair Associative Co-clustering",
+    "link": "https://doi.org/10.1007/978-3-032-05962-8_17",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "adouani2026fair",
+    "title": "Fair and Privacy-Preserving Synthetic Data Generation via Clustering-Based Variational Autoencoder and Adversarially Debiased Wasserstein Generative Adversarial Networks with Gradient Penalty",
+    "link": "https://doi.org/10.1007/978-3-032-05962-8_12",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "peiretti2026associative",
+    "title": "An Associative Approach to Fair Co-clustering",
+    "link": "https://ceur-ws.org/Vol-4182/paper68.pdf",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "unknown2026adversarial",
+    "title": "Adversarial Distance Metrics: A Threat to Fairness in Clustering-Based Decision Systems",
+    "link": "https://doi.org/10.5220/0015144800004103",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "shah2026enhancing",
+    "title": "Enhancing Fairness in Federated Learning Using Client Clustering and Personalized Models",
+    "link": "https://doi.org/10.1109/CCGRIDW69005.2026.00048",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "ahmad2025differentially",
+    "title": "Differentially Private Universal Coresets for ( α , β ) -Fair k -Median and k -Means Clustering",
+    "link": "https://doi.org/10.71448/BCDS2564-2",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "yan2025individual",
+    "title": "Individual fair fuzzy C-means clustering via density-adaptive spectral regularization",
+    "link": "https://doi.org/10.1016/J.NEUCOM.2025.130794",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "li2025game",
+    "title": "Game-Theoretic Optimization for Scale Fair Spectral Clustering",
+    "link": "https://doi.org/10.1007/978-981-96-9894-3_34",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "bandyapadhyay2025constant",
+    "title": "A Constant-Factor Approximation for Pairwise Fair k-Center Clustering",
+    "link": "https://doi.org/10.1007/978-3-031-93112-3_4",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "banerjee2025improved",
+    "title": "Improved fixed-parameter bounds for Min-Sum-Radii and Diameters k-clustering and their fair variants",
+    "link": "https://doi.org/10.48550/ARXIV.2501.17708",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "unknown2025fair",
+    "title": "Fair Incomplete Multi-View Clustering via Distribution Alignment",
+    "link": "https://doi.org/10.24963/IJCAI.2025/710",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "wu2025parameterized",
+    "title": "Parameterized Approximation Algorithm for Doubly Constrained Fair Clustering",
+    "link": "https://doi.org/10.24963/IJCAI.2025/67",
+    "added": "2026-12-03"
+  }
+]

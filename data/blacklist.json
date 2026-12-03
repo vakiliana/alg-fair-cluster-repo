@@ -616,5 +616,245 @@
     "title": "OAK: Restart- and Age-Aware Scheduling for Distributed Machine Learning on Shared GPU Clusters",
     "removed": "2026-10-03",
     "reason": "rejected in admin review"
+  },
+  {
+    "id": "roychowdhury2026floor",
+    "title": "Floor It, Then Fill It: Simulating Creator Ecosystems for Fair Video-Content Recommendation Systems at Billion User Scale",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "chen2026concurrent",
+    "title": "Concurrent Task Orchestration: Hierarchical Trusted Collaborator Group Formation for Constrained Resource Allocation",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "senthilkumar2026bounding",
+    "title": "Bounding Queue Waits for Fair Scheduling of Bursty HPC Workloads via Hierarchical Algorithms",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "curaba2026composable",
+    "title": "Composable, Knowledge-Driven Disservice Propagation for Complex Interdependent Services with a Flow-Allocation Module Validated Against Hydraulic Simulation",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "yoshizawa2026information",
+    "title": "An Information-Geometric Framework for OCS-Reconfigurable Interconnect Topology in Large-Scale AI Clusters",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "dinu2026cortex",
+    "title": "Cortex: A Fixed-Point Theory of Governed Coding Agents - Technical Report",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "schuldt2026narrowing",
+    "title": "Narrowing down the Hubble constant value by exploiting the extended surface brightness of the supernova Refsdal host galaxy",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "zhang2026discrete",
+    "title": "Discrete Annotation, Continuous Preference: Rethinking Supervision for Accurate and Generalizable Aesthetic Image Cropping",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "cheng2026rewarding",
+    "title": "Rewarding the Heroes: Hierarchical Gradient-Based Shapley for Fair Federated Valuation",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "fakcharoenphol2026o",
+    "title": "$O(1)$-Competitive Stochastic Online Metric Matching in General Metrics",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "casas2026cosmicjellyfish",
+    "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "jafta2026fairness",
+    "title": "A fairness threshold is not a portable standard: a statistical protocol for auditing algorithmic decisions about people in places",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "zhu2026feast",
+    "title": "FEAST: Fair and Efficient Adaptive Sampling for Task-Free On-Policy Learning",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "gong2026absolute",
+    "title": "Absolute User Fairness for a Downlink Multiuser MIMO-NOMA System",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "alseelawi2026qistas",
+    "title": "Qistas: A Pre-Registered, Portable Protocol for Fairness Evaluation of Large Language Models",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "lu2026online",
+    "title": "Online Bin Packing with Per-Bin Maximum Delay",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "kulhandjian2026jamming",
+    "title": "Jamming-Resilient OTFS-NOMA",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "li2027multiple",
+    "title": "Multiple Kernel Subspace Continual Clustering with Fairness-awareness for Multimodal Medical Data",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "li2026leveller",
+    "title": "LEVELLER: Fair Communication Scheduling via Progress-Rate Awareness in Multi-Tenant Training Clusters",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "thiede2026carbonshare",
+    "title": "CarbonShare: Carbon-Fair Allocation for Shared Clusters",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "wang2026tensorized",
+    "title": "Tensorized Parameter-Free Multi-View Spectral Clustering Based on Fair Representation Learning",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "unknown2026flclustering",
+    "title": "FLClustering: A Fair and Robust Federated Learning Approach in Heterogeneous Environments",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "zhang2026cluster",
+    "title": "Cluster-Fair-FL for Multi-Label Consumer Health Privacy-Preserving Image Analysis",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "ortega2026environment",
+    "title": "Environment-Aware Beam Clustering and Proportional-Fair Scheduling Using a Radio-Frequency Digital Twin",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "weng2026privacy",
+    "title": "Privacy-Preserving Distributed Event-Triggered Regulation of Heterogeneous Inverter Air Conditioner Clusters for Fair Demand Response",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "unknown2026hfed",
+    "title": "HFed-CMS: Cluster-Based Hierarchical Federated Multitask Learning With Fair Edge Node Selection",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "kitharidis2026visual",
+    "title": "Visual Model Selection using Feature Importance Clusters in Fairness-Performance Similarity Optimized Space",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "qian2026improving",
+    "title": "Improving Individual Fairness in Gaussian Mixture Clustering",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "li2026c",
+    "title": "C-SHIFT: Efficient Cluster-based Model Fairness Control under Data Drift",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "lee2026when",
+    "title": "When Do Simple Methods Suffice? Fair Baselines for Denoising, Trace Quality Control, and Acoustic-Texture Clustering of Chirp Sub-Bottom Profiler Data",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "gao2025bridging",
+    "title": "Bridging Fairness and Efficiency in Conformal Inference: A Surrogate-Assisted Group-Clustered Approach",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "mo2025fast",
+    "title": "Fast and Fair Training for Deep Learning in Heterogeneous GPU Clusters",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "song2025energy",
+    "title": "Energy-Efficient Trajectory Design and Unsupervised Clustering for AAV-Aided Fair Data Collections With Dense Ground Users",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "virvou2025requirements",
+    "title": "Requirements for Fair and Trustworthy AI: Overcoming Clustering and Stereotype Bias Through Individualized User Modeling",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "du2025efficiency",
+    "title": "Efficiency Optimization Under Spatiotemporal Sharing Fairness for Deep Learning Workloads in Heterogeneous GPU Clusters",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "jiang2025dike",
+    "title": "Dike: Enhancing Fairness and Efficiency in GPU Clusters for Deep Learning",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "masarik2025fair",
+    "title": "Fair Vertex Problems Parameterized by Cluster Vertex Deletion",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "fang2025fairfed",
+    "title": "FairFed++: Closing the Fairness Gap in Federated Learning Through Self-Evolving Clustered Optimization",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "wu2025cooperative",
+    "title": "Cooperative UAV Clustering for Fair Coverage of Communication Regions",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
+  },
+  {
+    "id": "kresan2025software",
+    "title": "Software Infrastructure for the fully containerized Cluster at GSI/FAIR",
+    "removed": "2026-12-03",
+    "reason": "rejected in admin review"
   }
 ]
