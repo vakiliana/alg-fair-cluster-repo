@@ -17,6 +17,7 @@ Run locally with:  python scripts/discover.py
 import datetime
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -40,6 +41,21 @@ ARXIV_QUERIES = [
 
 ARXIV_MAX = 60
 DBLP_MAX = 200
+
+
+DBLP_SUFFIX = re.compile(r"\s+\d{4}$")
+ARXIV_ID = re.compile(r"(\d{4}\.\d{4,5})(?:v\d+)?")
+
+
+def arxiv_base(s):
+    """'http://arxiv.org/abs/2609.07974v3' -> '2609.07974' (None if no arXiv id)."""
+    s = s or ""
+    # Only trust the pattern on arXiv URLs/DOIs or a bare id: DOIs such as
+    # 10.1016/J.INS.2026.124320 would otherwise look like arXiv ids.
+    if "arxiv" not in s.lower() and not ARXIV_ID.fullmatch(s):
+        return None
+    m = ARXIV_ID.search(s)
+    return m.group(1) if m else None
 
 
 def fetch(url, timeout=40):
@@ -135,7 +151,9 @@ def search_dblp():
         for s in filter(None, v.get("authors", "").split("\t")):
             ord_, _, name = s.partition("|")
             signed.append((int(ord_) if ord_.isdigit() else 0, name))
-        authors = ", ".join(name for _, name in sorted(signed))
+        # Drop DBLP homonym suffixes ("Peng Zhang 0008" -> "Peng Zhang"); left in,
+        # they also break the surname-based record id ("unknown2026...").
+        authors = ", ".join(DBLP_SUFFIX.sub("", name) for _, name in sorted(signed))
         year = int(v["year"][:4]) if v.get("year", "")[:4].isdigit() else None
         pub = v.get("pub", "")             # https://dblp.org/rec/conf/nips/Foo24
         key = pub.split("/rec/", 1)[1] if "/rec/" in pub else ""
@@ -168,15 +186,24 @@ def main():
 
     added, blocked, dup_flagged = [], [], []
     local_seen = set(seen.keys())
+    # arXiv ids without version: a retitled preprint (new version, new title)
+    # is still the same paper and must not be queued again.
+    seen_arxiv = {a for p in papers
+                  for a in (arxiv_base(p.get("id")), arxiv_base(p.get("link")), arxiv_base(p.get("pdf"))) if a}
     for c in candidates:
         nt = normalize_title(c["title"])
         if not nt or nt in local_seen:
+            continue
+        ax = arxiv_base(c.get("link")) or arxiv_base(c.get("id"))
+        if ax and ax in seen_arxiv:
             continue
         # Skip anything an admin previously removed (blacklist).
         if c.get("id") in blacklist["ids"] or nt in blacklist["titles"]:
             blocked.append(c["title"])
             continue
         local_seen.add(nt)
+        if ax:
+            seen_arxiv.add(ax)
         # Near-duplicate check against the existing database.
         dup, sim = find_near_duplicate(c["title"], papers, threshold=0.8)
         dup_of = ""
