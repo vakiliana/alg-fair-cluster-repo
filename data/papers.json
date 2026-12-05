@@ -5,7 +5,7 @@
     "authors": "Flavio Chierichetti, Ravi Kumar, Silvio Lattanzi, Sergei Vassilvitskii",
     "year": 2017,
     "venue": "NeurIPS",
-    "citations": 815,
+    "citations": 829,
     "link": "http://arxiv.org/abs/1802.05733v1",
     "pdf": "http://arxiv.org/pdf/1802.05733v1",
     "bib_link": "https://dblp.org/rec/conf/nips/Chierichetti0LV17",
@@ -24,7 +24,7 @@
       "Scalability of fairlet decomposition to massive datasets",
       "Fairlets for $k$-means (sum-of-squares) objective"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -35,7 +35,7 @@
     "authors": "Suman Kalyan Bera, Deeparnab Chakrabarty, Nicolas Flores, Maryam Negahbani",
     "year": 2019,
     "venue": "NeurIPS",
-    "citations": 458,
+    "citations": 469,
     "link": "http://arxiv.org/abs/1901.02393v2",
     "pdf": "http://arxiv.org/pdf/1901.02393v2",
     "bib_link": "https://dblp.org/rec/conf/nips/BeraCFN19",
@@ -53,7 +53,7 @@
       "Eliminating the additive constraint violation",
       "Lower bounds on the price of fairness for multiple overlapping groups"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -64,7 +64,7 @@
     "authors": "Arturs Backurs, Piotr Indyk, Krzysztof Onak, Baruch Schieber, Ali Vakilian, Tal Wagner",
     "year": 2019,
     "venue": "ICML",
-    "citations": 340,
+    "citations": 342,
     "link": "http://arxiv.org/abs/1902.03519v2",
     "pdf": "http://arxiv.org/pdf/1902.03519v2",
     "bib_link": "https://dblp.org/rec/conf/icml/BackursIOSVW19",
@@ -82,7 +82,7 @@
       "Near-linear fair clustering for more than two groups",
       "Dynamic / streaming maintenance of fairlets"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -93,7 +93,7 @@
     "authors": "Matthäus Kleindessner, Samira Samadi, Pranjal Awasthi, Jamie Morgenstern",
     "year": 2019,
     "venue": "ICML",
-    "citations": 284,
+    "citations": 288,
     "link": "http://arxiv.org/abs/1901.08668v2",
     "pdf": "http://arxiv.org/pdf/1901.08668v2",
     "bib_link": "https://dblp.org/rec/conf/icml/KleindessnerSAM19",
@@ -112,7 +112,7 @@
       "Individual- rather than group-fairness variants of spectral clustering",
       "Quantifying the fairness–cut-quality trade-off"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -123,7 +123,7 @@
     "authors": "Haris Angelidakis, Adam Kurpisz, Leon Sering, Rico Zenklusen",
     "year": 2022,
     "venue": "ICML",
-    "citations": 275,
+    "citations": 280,
     "link": "http://arxiv.org/abs/1901.08628v2",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Fair_k-center_clustering_for_data_summarization.pdf",
     "bib_link": "https://dblp.org/rec/conf/icml/AngelidakisKSZ22",
@@ -142,7 +142,7 @@
       "Scaling fair summarization to streaming or massive inputs",
       "Tight approximation lower bounds under representation constraints"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -153,7 +153,7 @@
     "authors": "Xingyu Chen, Brandon Fain, Liang Lyu, Kamesh Munagala",
     "year": 2019,
     "venue": "ICML",
-    "citations": 293,
+    "citations": 296,
     "link": "http://arxiv.org/abs/1905.03674v3",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Proportionally_fair_clustering.pdf",
     "bib_link": "https://dblp.org/rec/conf/icml/ChenFLM19",
@@ -171,7 +171,7 @@
       "Efficient algorithms achieving the best possible proportionality factor",
       "Proportional fairness for non-centroid and correlation clustering"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -182,7 +182,7 @@
     "authors": "Mehrdad Ghadiri, Samira Samadi, Santosh S. Vempala",
     "year": 2021,
     "venue": "FAccT",
-    "citations": 217,
+    "citations": 225,
     "link": "http://arxiv.org/abs/2006.10085v2",
     "pdf": "http://arxiv.org/pdf/2006.10085v2",
     "bib_link": "https://dblp.org/rec/conf/fat/GhadiriSV21",
@@ -200,7 +200,7 @@
       "Tight approximation factor for socially fair $k$-means",
       "Hardness of the min-max objective for many groups"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -229,7 +229,7 @@
       "Clustering-specific benchmark datasets with ground-truth sensitive groups",
       "Assessing representativeness and licensing of widely-reused datasets"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -240,7 +240,7 @@
     "authors": "Ioana Oriana Bercea, Martin Groß, Samir Khuller, Aounon Kumar, Clemens Rösner, Daniel R. Schmidt, Melanie Schmidt",
     "year": 2019,
     "venue": "APPROX",
-    "citations": 171,
+    "citations": 176,
     "link": "http://arxiv.org/abs/1811.10319v1",
     "pdf": "http://arxiv.org/pdf/1811.10319v1",
     "bib_link": "https://dblp.org/rec/conf/approx/Bercea0KKRS019",
@@ -259,7 +259,7 @@
       "Tight bounds for many overlapping groups",
       "Lower bounds on the true price of (exact) fairness"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -270,7 +270,7 @@
     "authors": "Lingxiao Huang, Shaofeng H.-C. Jiang, Nisheeth K. Vishnoi",
     "year": 2019,
     "venue": "NeurIPS",
-    "citations": 171,
+    "citations": 176,
     "link": "http://arxiv.org/abs/1906.08484v4",
     "pdf": "http://arxiv.org/pdf/1906.08484v4",
     "bib_link": "https://dblp.org/rec/conf/nips/HuangJV19",
@@ -289,7 +289,7 @@
       "Coresets for many groups without exponential blow-up",
       "Coresets for individually-fair objectives"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -300,7 +300,7 @@
     "authors": "Melanie Schmidt, Chris Schwiegelshohn, Christian Sohler",
     "year": 2019,
     "venue": "WAOA",
-    "citations": 156,
+    "citations": 161,
     "link": "http://arxiv.org/abs/1812.10854v4",
     "pdf": "http://arxiv.org/pdf/1812.10854v4",
     "bib_link": "https://dblp.org/rec/conf/waoa/0001SS19",
@@ -319,7 +319,7 @@
       "Fully-dynamic maintenance of fair coresets",
       "Fair coresets for objectives beyond $k$-means"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -330,7 +330,7 @@
     "authors": "Mohsen Abbasi, Aditya Bhaskara, Suresh Venkatasubramanian",
     "year": 2021,
     "venue": "FAccT",
-    "citations": 163,
+    "citations": 166,
     "link": "http://arxiv.org/abs/2006.11009v2",
     "pdf": "http://arxiv.org/pdf/2006.11009v2",
     "bib_link": "https://dblp.org/rec/conf/fat/AbbasiBV21",
@@ -349,7 +349,7 @@
       "Behaviour with many or overlapping groups",
       "Reconciling representation-cost fairness with balance fairness"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -360,7 +360,7 @@
     "authors": "Anshuman Chhabra, Karina Masalkovaite, Prasant Mohapatra",
     "year": 2021,
     "venue": "IEEE Access",
-    "citations": 190,
+    "citations": 194,
     "link": "https://ieeexplore.ieee.org/abstract/document/9541160/",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/access/ChhabraMM21",
@@ -378,7 +378,7 @@
       "Standard benchmarks and metrics for fair clustering",
       "Bridging theoretical and deep-learning fair clustering"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -389,7 +389,7 @@
     "authors": "Sepideh Mahabadi, Ali Vakilian",
     "year": 2020,
     "venue": "ICML",
-    "citations": 149,
+    "citations": 153,
     "link": "http://proceedings.mlr.press/v119/mahabadi20a.html",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Individual_fairness_for_k-clustering.pdf",
     "bib_link": "https://dblp.org/rec/conf/icml/MahabadiV20",
@@ -408,7 +408,7 @@
       "Combining individual fairness with group fairness",
       "Scalable individually-fair algorithms"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -448,7 +448,7 @@
     "authors": "Sara Ahmadian, Alessandro Epasto, Ravi Kumar, Mohammad Mahdian",
     "year": 2020,
     "venue": "AISTATS",
-    "citations": 104,
+    "citations": 105,
     "link": "http://arxiv.org/abs/2002.02274v2",
     "pdf": "http://arxiv.org/pdf/2002.02274v2",
     "bib_link": "https://dblp.org/rec/conf/aistats/AhmadianE0M20",
@@ -467,7 +467,7 @@
       "Many colors with tight ratios",
       "Min-max / social-fairness variants of correlation clustering"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -478,7 +478,7 @@
     "authors": "Sara Ahmadian, Alessandro Epasto, Marina Knittel, Ravi Kumar, Mohammad Mahdian, Benjamin Moseley, Philip Pham, Sergei Vassilvitskii, Yuyan Wang",
     "year": 2020,
     "venue": "NeurIPS",
-    "citations": 92,
+    "citations": 91,
     "link": "http://arxiv.org/abs/2006.10221v2",
     "pdf": "http://arxiv.org/pdf/2006.10221v2",
     "bib_link": "https://dblp.org/rec/conf/nips/AhmadianEK0MMPV20",
@@ -497,7 +497,7 @@
       "Individual fairness in hierarchies",
       "Scalable fair hierarchical clustering"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -508,7 +508,7 @@
     "authors": "Xinrui Jia, Kshiteej Sheth, Ola Svensson",
     "year": 2020,
     "venue": "IPCO",
-    "citations": 45,
+    "citations": 47,
     "link": "http://arxiv.org/abs/2007.04059v1",
     "pdf": "http://arxiv.org/pdf/2007.04059v1",
     "bib_link": "https://dblp.org/rec/conf/ipco/JiaSS20",
@@ -526,7 +526,7 @@
       "Tight approximation factors for fair $k$-center with outliers",
       "Streaming / distributed colorful $k$-center"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -537,7 +537,7 @@
     "authors": "Yury Makarychev, Ali Vakilian",
     "year": 2021,
     "venue": "COLT",
-    "citations": 89,
+    "citations": 94,
     "link": "http://arxiv.org/abs/2103.02512v2",
     "pdf": "http://arxiv.org/pdf/2103.02512v2",
     "bib_link": "https://dblp.org/rec/conf/colt/MakarychevV21",
@@ -554,7 +554,7 @@
       "Closing the gap between upper and lower bounds",
       "Polynomial-time constant-factor approximations for fixed number of groups"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -565,7 +565,7 @@
     "authors": "Evi Micha, Nisarg Shah",
     "year": 2020,
     "venue": "ICALP",
-    "citations": 91,
+    "citations": 96,
     "link": "https://doi.org/10.1017/9781108772662.011",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Proportionally_fair_clustering_revisited.pdf",
     "bib_link": "https://dblp.org/rec/conf/icalp/Micha020",
@@ -583,7 +583,7 @@
       "Efficient algorithms achieving the best possible core approximation",
       "Proportional fairness for non-centroid / correlation clustering"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -594,7 +594,7 @@
     "authors": "Savitha Sam Abraham, Deepak P., Sowmya S. Sundaram",
     "year": 2020,
     "venue": "edbt",
-    "citations": 74,
+    "citations": 76,
     "link": "http://arxiv.org/abs/1910.05113v2",
     "pdf": "http://arxiv.org/pdf/1910.05113v2",
     "bib_link": "https://dblp.org/rec/conf/edbt/Abraham0S20",
@@ -612,7 +612,7 @@
       "Scalability with many attributes",
       "Trade-offs between competing attributes’ fairness"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -623,7 +623,7 @@
     "authors": "Ali Vakilian, Mustafa Yalçıner",
     "year": 2022,
     "venue": "AISTATS",
-    "citations": 84,
+    "citations": 86,
     "link": "http://arxiv.org/abs/2106.14043v2",
     "pdf": "http://arxiv.org/pdf/2106.14043v2",
     "bib_link": "https://dblp.org/rec/conf/aistats/VakilianY22",
@@ -641,7 +641,7 @@
       "Removing bicriteria relaxations",
       "Scalable individually-fair algorithms"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -699,7 +699,7 @@
       "Combining individual with group fairness",
       "Efficient algorithms at scale"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -729,7 +729,7 @@
       "Scaling to many heterogeneous clients",
       "Privacy–fairness interactions"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -759,7 +759,7 @@
       "Many groups / continuous sensitive attributes",
       "Tuning the fairness–quality trade-off automatically"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -789,7 +789,7 @@
       "Tight bounds under noisy memberships",
       "Many groups with correlated uncertainty"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -819,7 +819,7 @@
       "Approximation guarantees for the pairwise objective",
       "Scaling community-preserving fair clustering"
     ],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": true
@@ -830,7 +830,7 @@
     "authors": "Seyed A. Esmaeili, Brian Brubach, Aravind Srinivasan, John Dickerson",
     "year": 2021,
     "venue": "NeurIPS",
-    "citations": 55,
+    "citations": 59,
     "link": "http://arxiv.org/abs/2106.07239v2",
     "pdf": "http://arxiv.org/pdf/2106.07239v2",
     "bib_link": "https://dblp.org/rec/conf/nips/EsmaeiliBSD21",
@@ -844,7 +844,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -855,7 +855,7 @@
     "authors": "Christopher Jung, Sampath Kannan, Neil Lutz",
     "year": 2020,
     "venue": "FORC",
-    "citations": 70,
+    "citations": 71,
     "link": "https://doi.org/10.1177/0145482x7506900712",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Service_in_your_neighborhood_Fairness_in_center_location.pdf",
     "bib_link": "https://dblp.org/rec/conf/forc/JungKL20",
@@ -869,7 +869,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -880,7 +880,7 @@
     "authors": "Eden Chlamtác, Yury Makarychev, Ali Vakilian",
     "year": 2022,
     "venue": "SODA",
-    "citations": 52,
+    "citations": 54,
     "link": "http://arxiv.org/abs/2111.04804v1",
     "pdf": "http://arxiv.org/pdf/2111.04804v1",
     "bib_link": "https://dblp.org/rec/conf/soda/ChlamtacMV22",
@@ -894,7 +894,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -905,7 +905,7 @@
     "authors": "Suhas Thejaswi, Bruno Ordozgoiti, Aristides Gionis",
     "year": 2021,
     "venue": "PKDD",
-    "citations": 51,
+    "citations": 53,
     "link": "https://doi.org/10.1007/978-3-030-86520-7_47",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Diversity-Aware_k-median_Clustering_with_Fair_Center_Representation.pdf",
     "bib_link": "https://dblp.org/rec/conf/pkdd/ThejaswiOG21",
@@ -919,7 +919,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -944,7 +944,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -955,7 +955,7 @@
     "authors": "Anshuman Chhabra, Prasant Mohapatra",
     "year": 2022,
     "venue": "ICMLA",
-    "citations": 41,
+    "citations": 42,
     "link": "http://arxiv.org/abs/2005.03197v4",
     "pdf": "http://arxiv.org/pdf/2005.03197v4",
     "bib_link": "https://dblp.org/rec/conf/icmla/ChhabraM22",
@@ -969,7 +969,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -980,7 +980,7 @@
     "authors": "Elfarouk Harb, Ho Shan Lam",
     "year": 2020,
     "venue": "NeurIPS",
-    "citations": 49,
+    "citations": 50,
     "link": "https://proceedings.neurips.cc/paper/2020/hash/a6d259bfbfa2062843ef543e21d7ec8e-Abstract.html",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/nips/HarbL20",
@@ -995,7 +995,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1020,7 +1020,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1031,7 +1031,7 @@
     "authors": "Brian Brubach, Darshan Chakrabarti, John P. Dickerson, Aravind Srinivasan, Leonidas Tsepenekas",
     "year": 2021,
     "venue": "AAAI",
-    "citations": 40,
+    "citations": 41,
     "link": "DBLP",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/https://doi.org/10.1609/aaai.v35i8.16842",
     "bib_link": "https://dblp.org/rec/conf/aaai/BrubachCDST21",
@@ -1045,7 +1045,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1056,7 +1056,7 @@
     "authors": "Ji Wang, Ding Lu, Ian Davidson, Zhaojun Bai",
     "year": 2023,
     "venue": "AISTATS",
-    "citations": 49,
+    "citations": 51,
     "link": "http://arxiv.org/abs/2210.16435v3",
     "pdf": "http://arxiv.org/pdf/2210.16435v3",
     "bib_link": "https://dblp.org/rec/conf/aistats/WangLDB23",
@@ -1071,7 +1071,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1096,7 +1096,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1107,7 +1107,7 @@
     "authors": "Bo Li, Lijun Li, Ankang Sun, Chenhao Wang, Yingfan Wang",
     "year": 2021,
     "venue": "ICML",
-    "citations": 42,
+    "citations": 43,
     "link": "http://arxiv.org/abs/2203.17146v1",
     "pdf": "http://arxiv.org/pdf/2203.17146v1",
     "bib_link": "https://dblp.org/rec/conf/icml/LiLSWW21",
@@ -1121,7 +1121,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1132,7 +1132,7 @@
     "authors": "Pengxin Zeng, Yunfan Li, Peng Hu, Dezhong Peng, Jiancheng Lv, Xi Peng",
     "year": 2023,
     "venue": "CVPR",
-    "citations": 38,
+    "citations": 39,
     "link": "http://openaccess.thecvf.com/content/CVPR2023/html/Zeng_Deep_Fair_Clustering_via_Maximizing_and_Minimizing_Mutual_Information_Theory_CVPR_2023_paper.html",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/cvpr/Zeng00P0023",
@@ -1147,7 +1147,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1172,7 +1172,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1183,7 +1183,7 @@
     "authors": "Matteo Böhm, Adriano Fazzone, Stefano Leonardi, Chris Schwiegelshohn",
     "year": 2020,
     "venue": "arXiv",
-    "citations": 33,
+    "citations": 34,
     "link": "http://arxiv.org/abs/2002.07892v2",
     "pdf": "http://arxiv.org/pdf/2002.07892v2",
     "bib_link": "https://dblp.org/rec/journals/corr/abs-2002-07892",
@@ -1197,7 +1197,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1208,7 +1208,7 @@
     "authors": "Sèdjro Salomon Hotegni, Sepideh Mahabadi, Ali Vakilian",
     "year": 2023,
     "venue": "ICML",
-    "citations": 37,
+    "citations": 42,
     "link": "http://arxiv.org/abs/2306.06778v2",
     "pdf": "http://arxiv.org/pdf/2306.06778v2",
     "bib_link": "https://dblp.org/rec/conf/icml/HotegniMV23",
@@ -1223,7 +1223,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1248,7 +1248,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1273,7 +1273,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1298,7 +1298,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1309,7 +1309,7 @@
     "authors": "Leon Kellerhals, Jannik Peters",
     "year": 2024,
     "venue": "NeurIPS",
-    "citations": 49,
+    "citations": 51,
     "link": "http://arxiv.org/abs/2310.18162v2",
     "pdf": "http://arxiv.org/pdf/2310.18162v2",
     "bib_link": "https://dblp.org/rec/conf/nips/Kellerhals024",
@@ -1323,7 +1323,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1334,7 +1334,7 @@
     "authors": "Dishant Goyal, Ragesh Jaiswal",
     "year": 2023,
     "venue": "IPL",
-    "citations": 30,
+    "citations": 32,
     "link": "http://arxiv.org/abs/2106.06755v2",
     "pdf": "http://arxiv.org/pdf/2106.06755v2",
     "bib_link": "https://dblp.org/rec/journals/ipl/GoyalJ23",
@@ -1348,7 +1348,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1373,7 +1373,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1384,7 +1384,7 @@
     "authors": "Tanvi Bajpai, Deeparnab Chakrabarty, Chandra Chekuri, Maryam Negahbani",
     "year": 2021,
     "venue": "ICALP",
-    "citations": 28,
+    "citations": 30,
     "link": "https://arxiv.org/abs/2103.03337",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/icalp/BajpaiCCN21",
@@ -1398,7 +1398,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1448,7 +1448,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1473,7 +1473,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1498,7 +1498,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1523,7 +1523,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1534,7 +1534,7 @@
     "authors": "Suman K. Bera, Syamantak Das, Sainyam Galhotra, Sagar Sudhir Kale",
     "year": 2022,
     "venue": "WWW",
-    "citations": 26,
+    "citations": 27,
     "link": "https://doi.org/10.1145/3485447.3512188",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Fair_k-center_clustering_in_MapReduce_and_streaming_settings.pdf",
     "bib_link": "https://dblp.org/rec/conf/www/BeraDGK22",
@@ -1548,7 +1548,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1573,7 +1573,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1599,7 +1599,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1624,7 +1624,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1649,7 +1649,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1674,7 +1674,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1685,7 +1685,7 @@
     "authors": "Sainyam Galhotra, Sandhya Saisubramanian, Shlomo Zilberstein",
     "year": 2021,
     "venue": "AIES",
-    "citations": 18,
+    "citations": 19,
     "link": "https://dl.acm.org/doi/abs/10.1145/3461702.3462558",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/aies/GalhotraSZ21",
@@ -1699,7 +1699,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1724,7 +1724,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1735,7 +1735,7 @@
     "authors": "MohammadHossein Bateni, Vincent Cohen-Addad, Alessandro Epasto, Silvio Lattanzi",
     "year": 2024,
     "venue": "AISTATS",
-    "citations": 27,
+    "citations": 28,
     "link": "http://arxiv.org/abs/2402.06730v1",
     "pdf": "http://arxiv.org/pdf/2402.06730v1",
     "bib_link": "https://dblp.org/rec/conf/aistats/BateniCEL24",
@@ -1749,7 +1749,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1774,7 +1774,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1799,7 +1799,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1824,7 +1824,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1835,7 +1835,7 @@
     "authors": "Ilya Amburg, Nate Veldt, Austin R. Benson",
     "year": 2020,
     "venue": "arXiv",
-    "citations": 26,
+    "citations": 27,
     "link": "https://doi.org/10.1137/1.9781611977172.17",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Fair_clustering_for_diverse_and_experienced_groups.pdf",
     "bib_link": "https://dblp.org/rec/journals/corr/abs-2006-05645",
@@ -1849,7 +1849,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1860,7 +1860,7 @@
     "authors": "Shubham Gupta, Ambedkar Dukkipati",
     "year": 2022,
     "venue": "NeurIPS",
-    "citations": 19,
+    "citations": 20,
     "link": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/57d7e7e1593ad1ab6818c258fa5654ce-Abstract-Conference.html",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/nips/GuptaD22",
@@ -1874,7 +1874,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1899,7 +1899,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1910,7 +1910,7 @@
     "authors": "Suhas Thejaswi, Ameet Gadekar, Bruno Ordozgoiti, Michal Osadnik",
     "year": 2022,
     "venue": "KDD",
-    "citations": 24,
+    "citations": 25,
     "link": "https://doi.org/10.1609/aaai.v36i4.20305",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/kdd/ThejaswiGOO22",
@@ -1925,7 +1925,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1936,7 +1936,7 @@
     "authors": "John P. Dickerson, Seyed A. Esmaeili, Jamie H. Morgenstern, Claire Jie Zhang",
     "year": 2023,
     "venue": "NeurIPS",
-    "citations": 20,
+    "citations": 23,
     "link": "http://papers.nips.cc/paper_files/paper/2023/hash/2ab87e2179b8ea209b52463802d62560-Abstract-Conference.html",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Doubly_constrained_fair_clustering.pdf",
     "bib_link": "https://dblp.org/rec/conf/nips/DickersonEMZ23",
@@ -1950,7 +1950,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -1975,7 +1975,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2001,7 +2001,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2012,7 +2012,7 @@
     "authors": "Seyed A. Esmaeili, Sharmila Duppala, John P. Dickerson, Brian Brubach",
     "year": 2022,
     "venue": "KDD",
-    "citations": 16,
+    "citations": 17,
     "link": "https://doi.org/10.1145/3534678.3539451",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Fair_labeled_clustering.pdf",
     "bib_link": "https://dblp.org/rec/conf/kdd/EsmaeiliDDB22",
@@ -2026,7 +2026,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2037,7 +2037,7 @@
     "authors": "Zhen Dai, Yury Makarychev, Ali Vakilian",
     "year": 2022,
     "venue": "FAccT",
-    "citations": 12,
+    "citations": 13,
     "link": "https://doi.org/10.1145/3531146.3533146",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Fair_representation_clustering_with_several_protected_classes.pdf",
     "bib_link": "https://dblp.org/rec/conf/fat/DaiMV22",
@@ -2051,7 +2051,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2062,7 +2062,7 @@
     "authors": "Siamak Ghodsi, Seyed Amjad Seyedi, Eirini Ntoutsi",
     "year": 2024,
     "venue": "pakdd",
-    "citations": 18,
+    "citations": 19,
     "link": "https://doi.org/10.1007/978-981-97-2242-6_23",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Towards_cohesion-fairness_harmony_Contrastive_regularization_in_individual_fair_graph_clustering.pdf",
     "bib_link": "https://dblp.org/rec/conf/pakdd/GhodsiSN24",
@@ -2076,7 +2076,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2101,7 +2101,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2127,7 +2127,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2138,7 +2138,7 @@
     "authors": "Renbo Pan, Caiming Zhong, Jiangbo Qian",
     "year": 2024,
     "venue": "tii",
-    "citations": 33,
+    "citations": 34,
     "link": "https://doi.org/10.1109/tii.2023.3342888",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/tii/PanZQ24",
@@ -2152,7 +2152,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2177,7 +2177,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2202,7 +2202,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2227,7 +2227,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2252,7 +2252,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2263,7 +2263,7 @@
     "authors": "Ioannis Caragiannis, Evi Micha, Nisarg Shah",
     "year": 2024,
     "venue": "NeurIPS",
-    "citations": 23,
+    "citations": 24,
     "link": "https://doi.org/10.1007/978-3-031-49094-1_2",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Proportional_fairness_in_non-centroid_clustering.pdf",
     "bib_link": "https://dblp.org/rec/conf/nips/CaragiannisM024",
@@ -2277,7 +2277,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2288,7 +2288,7 @@
     "authors": "Matteo Böhm, Adriano Fazzone, Stefano Leonardi, Cristina Menghini, Chris Schwiegelshohn",
     "year": 2021,
     "venue": "orl",
-    "citations": 9,
+    "citations": 10,
     "link": "https://doi.org/10.1016/j.orl.2021.08.011",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/orl/BohmFLMS21",
@@ -2302,7 +2302,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2327,7 +2327,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2352,7 +2352,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2363,7 +2363,7 @@
     "authors": "Daichi Amagata",
     "year": 2024,
     "venue": "AISTATS",
-    "citations": 12,
+    "citations": 13,
     "link": "https://doi.org/10.1007/978-3-030-96772-7_39",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Fair_k-center_clustering_with_outliers.pdf",
     "bib_link": "https://dblp.org/rec/conf/aistats/Amagata24",
@@ -2377,7 +2377,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2402,7 +2402,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2413,7 +2413,7 @@
     "authors": "Rongwen Li, Haiyang Hu, Liang Du, Jiarong Chen, Bingbing Jiang, Peng Zhou",
     "year": 2024,
     "venue": "ACM Multimedia",
-    "citations": 16,
+    "citations": 17,
     "link": "https://dl.acm.org/doi/abs/10.1145/3664647.3681162",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/mm/LiHDC0Z24",
@@ -2427,7 +2427,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2452,7 +2452,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2477,7 +2477,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2502,7 +2502,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2513,7 +2513,7 @@
     "authors": "Peng Zhou, Rongwen Li, Zhaolong Ling, Liang Du, Xinwang Liu",
     "year": 2025,
     "venue": "IEEE Trans. Pattern Anal. Mach. Intell.",
-    "citations": 33,
+    "citations": 34,
     "link": "https://doi.org/10.1109/tpami.2024.3507857",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/pami/ZhouLLDL25",
@@ -2527,7 +2527,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2538,7 +2538,7 @@
     "authors": "Sayan Bandyapadhyay, Eden Chlamtác, Yury Makarychev, Ali Vakilian",
     "year": 2024,
     "venue": "arXiv",
-    "citations": 8,
+    "citations": 9,
     "link": "https://arxiv.org/abs/2405.10378",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/corr/abs-2405-10378",
@@ -2552,7 +2552,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2577,7 +2577,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2588,7 +2588,7 @@
     "authors": "Connor Lawless, Oktay Günlük",
     "year": 2024,
     "venue": "CPAIOR",
-    "citations": 9,
+    "citations": 10,
     "link": "http://arxiv.org/abs/2302.03151v2",
     "pdf": "http://arxiv.org/pdf/2302.03151v2",
     "bib_link": "https://dblp.org/rec/conf/cpaior/LawlessG24",
@@ -2602,7 +2602,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2613,7 +2613,7 @@
     "authors": "Katrin Casel, Tobias Friedrich, Martin Schirneck, Simon Wietheger",
     "year": 2023,
     "venue": "FORC",
-    "citations": 7,
+    "citations": 8,
     "link": "https://arxiv.org/abs/2302.11295",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/forc/Casel0SW23",
@@ -2627,7 +2627,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2638,7 +2638,7 @@
     "authors": "Rashida Hakim, Ana-Andreea Stoica, Christos H. Papadimitriou, Mihalis Yannakakis",
     "year": 2024,
     "venue": "arXiv",
-    "citations": 8,
+    "citations": 9,
     "link": "https://arxiv.org/abs/2408.10002",
     "pdf": "https://arxiv.org/pdf/2408.10002",
     "bib_link": "https://dblp.org/rec/journals/corr/abs-2408-10002",
@@ -2652,7 +2652,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2663,7 +2663,7 @@
     "authors": "Vincent Cohen-Addad, Shaofeng H.-C. Jiang, Qiaoyuan Yang, Yubo Zhang, Samson Zhou",
     "year": 2025,
     "venue": "ICLR",
-    "citations": 10,
+    "citations": 12,
     "link": "https://arxiv.org/abs/2503.05173",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/iclr/Cohen-AddadJYZZ25",
@@ -2677,7 +2677,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2688,7 +2688,7 @@
     "authors": "Xiaoliang Wu, Qilong Feng, Ziyun Huang, Jinhui Xu, Jianxin Wang",
     "year": 2024,
     "venue": "atal",
-    "citations": 10,
+    "citations": 11,
     "link": "https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2024/pdfs/p1938.pdf",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/atal/WuFH0024",
@@ -2702,7 +2702,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2713,7 +2713,7 @@
     "authors": "John Dickerson, Seyed A. Esmaeili, Jamie Morgenstern, Claire Jie Zhang",
     "year": 2025,
     "venue": "satml",
-    "citations": 8,
+    "citations": 9,
     "link": "http://arxiv.org/abs/2406.15960v1",
     "pdf": "http://arxiv.org/pdf/2406.15960v1",
     "bib_link": "https://dblp.org/rec/conf/satml/0001EMZ25",
@@ -2727,7 +2727,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2752,7 +2752,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2763,7 +2763,7 @@
     "authors": "Zhijing Yang, Hui Zhang, Chunming Yang, Bo Li, Xujian Zhao, Yin Long",
     "year": 2025,
     "venue": "kais",
-    "citations": 6,
+    "citations": 7,
     "link": "https://doi.org/10.21203/rs.3.rs-3839431/v1",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/Spectral_clustering_with_scale_fairness_constraints.pdf",
     "bib_link": "https://dblp.org/rec/journals/kais/YangZYLZL25",
@@ -2777,7 +2777,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2802,7 +2802,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2827,7 +2827,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2838,7 +2838,7 @@
     "authors": "Tonya Nguyen, Sabriya Alam, Cathy Hu, Catherine Albiston, Niloufar Salehi",
     "year": 2024,
     "venue": "Proc. ACM Hum. Comput. Interact.",
-    "citations": 13,
+    "citations": 14,
     "link": "https://dl.acm.org/doi/abs/10.1145/3687058",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/pacmhci/NguyenAHAS24",
@@ -2852,7 +2852,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2877,7 +2877,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2902,7 +2902,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2913,7 +2913,7 @@
     "authors": "Lena Krieger, Anna Beer, Pernille Matthews, Anneka Myrup Thiesson, Ira Assent",
     "year": 2025,
     "venue": "ICLR",
-    "citations": 9,
+    "citations": 10,
     "link": "https://doi.org/10.3233/jifs-202449",
     "pdf": "https://vakiliana.github.io/alg-fair-cluster-repo/related-pdfs/FairDen_Fair_Density-Based_Clustering.pdf",
     "bib_link": "https://dblp.org/rec/conf/iclr/Krieger0MTA25",
@@ -2927,7 +2927,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2938,7 +2938,7 @@
     "authors": "Ameet Gadekar, Aristides Gionis, Suhas Thejaswi",
     "year": 2025,
     "venue": "WWW",
-    "citations": 9,
+    "citations": 10,
     "link": "https://arxiv.org/abs/2410.12913",
     "pdf": "https://arxiv.org/pdf/2410.12913",
     "bib_link": "https://arxiv.org/abs/2410.12913v1",
@@ -2953,7 +2953,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -2978,7 +2978,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3003,7 +3003,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3028,7 +3028,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3039,7 +3039,7 @@
     "authors": "Zhijing Yang, Hui Zhang, Chunming Yang, Yi Yang, Bo Li",
     "year": 2023,
     "venue": "ICPADS",
-    "citations": 3,
+    "citations": 4,
     "link": "https://doi.org/10.1109/icpads60453.2023.00218",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/icpads/YangZYYL23",
@@ -3054,7 +3054,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3079,7 +3079,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3104,7 +3104,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3129,7 +3129,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3140,7 +3140,7 @@
     "authors": "Sharmila Duppala, Juan Luque, John P. Dickerson, Seyed A. Esmaeili",
     "year": 2024,
     "venue": "AISTATS",
-    "citations": 5,
+    "citations": 6,
     "link": "http://arxiv.org/abs/2406.00599v3",
     "pdf": "http://arxiv.org/pdf/2406.00599v3",
     "bib_link": "https://arxiv.org/abs/2406.00599v3",
@@ -3154,7 +3154,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3179,7 +3179,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3204,7 +3204,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3229,7 +3229,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3254,7 +3254,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3265,7 +3265,7 @@
     "authors": "Zhijing Yang, Hui Zhang, Chunming Yang, Bo Li, Xujian Zhao, Yin Long",
     "year": 2024,
     "venue": "ssdbm",
-    "citations": 1,
+    "citations": 2,
     "link": "https://doi.org/10.1145/3676288.3676301",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/ssdbm/YangZYLZL24",
@@ -3279,7 +3279,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3304,7 +3304,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3329,7 +3329,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3354,7 +3354,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3380,7 +3380,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3405,7 +3405,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3430,7 +3430,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3455,7 +3455,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3480,7 +3480,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3530,7 +3530,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3566,7 +3566,7 @@
     "authors": "M. Jiang, J. Zhou, L. Hu, X. Liu, Z. He, Z. Chen",
     "year": 2025,
     "venue": "",
-    "citations": 4,
+    "citations": 5,
     "link": "https://arxiv.org/abs/2508.04071",
     "pdf": "",
     "bib_link": "",
@@ -3581,7 +3581,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3617,7 +3617,7 @@
     "authors": "Haiming Xu, Qianqian Wang, Boyue Wang, Quanxue Gao",
     "year": 2025,
     "venue": "CVPR",
-    "citations": 14,
+    "citations": 20,
     "link": "http://openaccess.thecvf.com/content/CVPR2025/html/Xu_Deep_Fair_Multi-View_Clustering_with_Attention_KAN_CVPR_2025_paper.html",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/cvpr/Xu0WG25",
@@ -3631,7 +3631,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3656,7 +3656,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3692,7 +3692,7 @@
     "authors": "Ameet Gadekar, Suhas Thejaswi",
     "year": 2025,
     "venue": "arXiv",
-    "citations": 4,
+    "citations": 5,
     "link": "https://arxiv.org/abs/2505.15905",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/corr/abs-2505-15905",
@@ -3707,7 +3707,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3718,7 +3718,7 @@
     "authors": "Vladimir Braverman, Prathamesh Dharangutte, Shaofeng H.-C. Jiang, Hoai-An Nguyen, Chen Wang, Yubo Zhang, Samson Zhou",
     "year": 2025,
     "venue": "arXiv",
-    "citations": 6,
+    "citations": 8,
     "link": "https://arxiv.org/abs/2506.12287",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/corr/abs-2506-12287",
@@ -3732,7 +3732,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3757,7 +3757,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3818,7 +3818,7 @@
     "authors": "Zhijing Yang, Boyang Yan, Junjie Zheng, Yiding Tang, Chuan Qian, Hui Zhang",
     "year": 2025,
     "venue": "ICASSP",
-    "citations": 1,
+    "citations": 2,
     "link": "https://doi.org/10.1109/icassp49660.2025.10888003",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/icassp/YangYZTQZ25",
@@ -3832,7 +3832,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3957,7 +3957,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -3982,7 +3982,7 @@
     "definition": "",
     "contribution": "",
     "open_problems": [],
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2025-01-01",
     "ai_labeled": true,
     "ai_notes": false
@@ -4035,7 +4035,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4149,7 +4149,7 @@
     "authors": "Nicole Funk, Annika Hennes, Johanna Hillebrand, Sarah Sturm",
     "year": 2026,
     "venue": "arXiv",
-    "citations": 1,
+    "citations": 2,
     "link": "http://arxiv.org/abs/2604.16061v1",
     "pdf": "https://arxiv.org/pdf/2604.16061v1",
     "bib_link": "",
@@ -4165,7 +4165,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4270,7 +4270,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4296,7 +4296,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4306,7 +4306,7 @@
     "authors": "Shengfei Wei, Suyuan Liu, Jun Wang, Ke Liang, Miaomiao Li, Lei Luo",
     "year": 2025,
     "venue": "arXiv",
-    "citations": 1,
+    "citations": 2,
     "link": "http://arxiv.org/abs/2511.09889v1",
     "pdf": "https://arxiv.org/pdf/2511.09889v1",
     "bib_link": "",
@@ -4322,7 +4322,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4348,7 +4348,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4374,7 +4374,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4452,7 +4452,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4478,7 +4478,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4504,7 +4504,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4530,7 +4530,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4566,7 +4566,7 @@
     "authors": "Suhas Thejaswi, Ameet Gadekar, Bruno Ordozgoiti, Aristides Gionis",
     "year": 2024,
     "venue": "arXiv",
-    "citations": 8,
+    "citations": 9,
     "link": "http://arxiv.org/abs/2401.05502v3",
     "pdf": "https://arxiv.org/pdf/2401.05502v3",
     "bib_link": "",
@@ -4583,7 +4583,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4609,7 +4609,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4635,7 +4635,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4645,7 +4645,7 @@
     "authors": "Haris Aziz, Barton E. Lee, Sean Morota Chu, Jeremy Vollen",
     "year": 2023,
     "venue": "arXiv",
-    "citations": 33,
+    "citations": 34,
     "link": "http://arxiv.org/abs/2304.13917v3",
     "pdf": "https://arxiv.org/pdf/2304.13917v3",
     "bib_link": "",
@@ -4661,7 +4661,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4671,7 +4671,7 @@
     "authors": "Georg Anegg, Laura Vargas Koch, Rico Zenklusen",
     "year": 2022,
     "venue": "arXiv",
-    "citations": 9,
+    "citations": 10,
     "link": "http://arxiv.org/abs/2207.02609v1",
     "pdf": "https://arxiv.org/pdf/2207.02609v1",
     "bib_link": "",
@@ -4687,7 +4687,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4713,7 +4713,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4775,7 +4775,7 @@
     "authors": "Fateme Abbasi, Sandip Banerjee, Jarosław Byrka, Parinya Chalermsook, Ameet Gadekar, Kamyar Khodamoradi, Dániel Marx, Roohani Sharma, Joachim Spoerhase",
     "year": 2023,
     "venue": "arXiv",
-    "citations": 49,
+    "citations": 51,
     "link": "http://arxiv.org/abs/2304.03146v1",
     "pdf": "https://arxiv.org/pdf/2304.03146v1",
     "bib_link": "",
@@ -4791,7 +4791,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4817,7 +4817,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4827,7 +4827,7 @@
     "authors": "Matthijs Ebbens, Nicole Funk, Jan Höckendorff, Christian Sohler, Vera Weil",
     "year": 2024,
     "venue": "arXiv",
-    "citations": 5,
+    "citations": 6,
     "link": "http://arxiv.org/abs/2412.04943v2",
     "pdf": "https://arxiv.org/pdf/2412.04943v2",
     "bib_link": "",
@@ -4844,7 +4844,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4896,7 +4896,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4922,7 +4922,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4948,7 +4948,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4958,7 +4958,7 @@
     "authors": "Ruixin Feng, Caiming Zhong, Jiangbo Qian, Tiejun Pan, Xiaodong Yue",
     "year": 2026,
     "venue": "Pattern Recognit.",
-    "citations": 2,
+    "citations": 4,
     "link": "https://doi.org/10.1016/j.patcog.2025.112821",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/pr/FengZQPY26",
@@ -4974,7 +4974,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -4984,7 +4984,7 @@
     "authors": "Haodong Zhang, Xinyue Wang, Tao Ren, Yifan Wang, Siyu Yi, Fanchun Meng, Zeyu Ma, Qingqing Long, Wei Ju",
     "year": 2026,
     "venue": "AAAI",
-    "citations": 9,
+    "citations": 13,
     "link": "https://doi.org/10.1609/aaai.v40i33.40046",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/aaai/ZhangWRWYMMLJ26",
@@ -5000,7 +5000,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5036,7 +5036,7 @@
     "authors": "Zhijing Yang, Hui Zhang, Chunming Yang, Bo Li, Xujian Zhao, Yin Long",
     "year": 2025,
     "venue": "Inf. Process. Manag.",
-    "citations": 5,
+    "citations": 6,
     "link": "https://doi.org/10.1016/j.ipm.2025.104124",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/ipm/YangZYLZL25",
@@ -5052,7 +5052,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5062,7 +5062,7 @@
     "authors": "Zhijing Yang, Yiding Tang, Boyang Yan, Junjie Zheng, Chuan Qian, Yi Yang, Hui Zhang",
     "year": 2025,
     "venue": "IJCNN",
-    "citations": 0,
+    "citations": 1,
     "link": "https://doi.org/10.1109/IJCNN64981.2025.11227190",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/ijcnn/YangTYZQYZ25",
@@ -5078,7 +5078,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5104,7 +5104,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5157,7 +5157,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5167,7 +5167,7 @@
     "authors": "Zhen Zhang, Xiaohong Chen, Limei Liu, Jie Chen, Junyu Huang, Qilong Feng",
     "year": 2026,
     "venue": "Inf. Comput.",
-    "citations": 11,
+    "citations": 12,
     "link": "https://doi.org/10.1016/j.ic.2026.105457",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/iandc/ZhangCLCHF26",
@@ -5183,7 +5183,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5193,7 +5193,7 @@
     "authors": "Longkun Guo, Zeyu Lin, Chaoqi Jia, Chao Chen",
     "year": 2026,
     "venue": "AAAI",
-    "citations": 4,
+    "citations": 5,
     "link": "https://doi.org/10.1609/aaai.v40i43.41022",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/aaai/GuoLJC26",
@@ -5210,7 +5210,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5220,7 +5220,7 @@
     "authors": "Qianqian Wang, Haiming Xu, Wei Feng, Quanxue Gao",
     "year": 2026,
     "venue": "AAAI",
-    "citations": 3,
+    "citations": 6,
     "link": "https://doi.org/10.1609/aaai.v40i12.37967",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/aaai/WangXFG26",
@@ -5237,7 +5237,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5247,7 +5247,7 @@
     "authors": "Longkun Guo, Chaoqi Jia, Chao Chen",
     "year": 2026,
     "venue": "WWW",
-    "citations": 1,
+    "citations": 2,
     "link": "https://doi.org/10.1145/3774904.3792450",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/www/GuoJC26",
@@ -5263,7 +5263,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5289,7 +5289,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5315,7 +5315,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5325,7 +5325,7 @@
     "authors": "Zhijing Yang, Chuan Qian, Junjie Zheng, Yiding Tang, Boyang Yan, Hui Zhang",
     "year": 2025,
     "venue": "ICASSP",
-    "citations": 0,
+    "citations": 1,
     "link": "https://doi.org/10.1109/ICASSP49660.2025.10888644",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/icassp/YangQZTYZ25",
@@ -5341,7 +5341,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5404,7 +5404,7 @@
     "authors": "Feng Li, Wen Jun Tan, Moon Gi Seok, Wentong Cai",
     "year": 2024,
     "venue": "J. Parallel Distributed Comput.",
-    "citations": 9,
+    "citations": 10,
     "link": "https://doi.org/10.1016/j.jpdc.2024.104968",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/jpdc/0007TS024",
@@ -5420,7 +5420,7 @@
     "open_problems": [],
     "ai_labeled": true,
     "ai_notes": false,
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-07-01",
     "status": ""
   },
@@ -5529,7 +5529,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-08-25",
     "status": "",
     "submitted_via": "issue #25"
@@ -5540,7 +5540,7 @@
     "authors": "",
     "year": null,
     "venue": "",
-    "citations": 0,
+    "citations": 1,
     "link": "https://www.sciencedirect.com/science/article/pii/S0890540126001008",
     "pdf": "",
     "bib_link": "@article{thejaswi2026hardness,",
@@ -5557,7 +5557,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-08-25",
     "status": "",
     "submitted_via": "issue #26"
@@ -5568,7 +5568,7 @@
     "authors": "Aditya Anand, Yury Makarychev, Liren Shan",
     "year": 2026,
     "venue": "arXiv",
-    "citations": 1,
+    "citations": 3,
     "link": "http://arxiv.org/abs/2608.30026v1",
     "pdf": "https://arxiv.org/pdf/2608.30026v1",
     "bib_link": "",
@@ -5585,7 +5585,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-09-01",
     "status": ""
   },
@@ -5612,7 +5612,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "2026-11-05",
+    "citations_updated": "2026-12-05",
     "added": "2026-09-01",
     "status": ""
   },
@@ -5844,7 +5844,7 @@
     "pdf": "https://arxiv.org/pdf/2611.40409v1",
     "bib_link": "",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "LGh33BjGciUJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Theory / approximation"
@@ -5871,7 +5871,7 @@
     "pdf": "https://arxiv.org/pdf/2611.23631v1",
     "bib_link": "",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "p9wWmV_Xb48J",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Deep / ML"
@@ -5898,7 +5898,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/isci/SongDWM27",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "uuf4TcDBYt4J",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -5925,7 +5925,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/jikm/KhazaeiH26",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "DbvPX_W8QW0J",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -5947,12 +5947,12 @@
     "authors": "Lunhao Zhang, Pengzhi Gao, Peng Zhang",
     "year": 2026,
     "venue": "IEEE Trans. Knowl. Data Eng.",
-    "citations": 0,
+    "citations": 2,
     "link": "https://doi.org/10.1109/TKDE.2026.3720825",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/tkde/ZhangGZ26",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "3c56EgKynmkJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -5964,7 +5964,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -5979,7 +5979,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/flairs/MaierSS26",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "o0vRO4WrbdMJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -6001,12 +6001,12 @@
     "authors": "Xiaoliang Wu, Ting Liang, Zhize Li, Qilong Feng",
     "year": 2026,
     "venue": "IJCAI/ECAI",
-    "citations": 0,
+    "citations": 1,
     "link": "https://doi.org/10.24963/IJCAI.2026/92",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/ijcai/WuLLF26",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "Z2cE4x8W5dUJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Theory / approximation"
@@ -6018,7 +6018,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6028,12 +6028,12 @@
     "authors": "Yupeng Xi, Chao Jing",
     "year": 2026,
     "venue": "Comput. Networks",
-    "citations": 0,
+    "citations": 5,
     "link": "https://doi.org/10.1016/J.COMNET.2025.111883",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/cn/XiJ26",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "NUD2V6Ltg0QJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Deep / ML"
@@ -6045,7 +6045,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6060,7 +6060,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/tamc/LuG25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "eZmL7wT9rw0J",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Deep / ML",
@@ -6088,7 +6088,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/ijcnn/WuYZZ26",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "-RoEFKmB7nAJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Deep / ML"
@@ -6110,12 +6110,12 @@
     "authors": "Antonia Karra, Georgios Vardakas, Evaggelia Pitoura, Aristidis Likas",
     "year": 2026,
     "venue": "PKDD/ECML Workshops (1)",
-    "citations": 0,
+    "citations": 2,
     "link": "https://doi.org/10.1007/978-3-032-19096-3_20",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/pkdd/KarraVPL25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "G_SOaV0xLlcJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -6127,7 +6127,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6142,7 +6142,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/pkdd/PeirettiP25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "5rAMS8Fz13wJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -6182,7 +6182,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6197,7 +6197,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/sebd/PeirettiP25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "oqvyVcrmb7sJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -6236,7 +6236,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6251,7 +6251,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/ccgrid/ShahMJ26",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "n9gRIMAG3PIJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -6273,12 +6273,12 @@
     "authors": "Iftikhar Ahmad, Wang Zu",
     "year": 2025,
     "venue": "Bull. Comput. Data Sci.",
-    "citations": 0,
+    "citations": 2,
     "link": "https://doi.org/10.71448/BCDS2564-2",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/bcds/AhmadZ25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "RveRepVnU1MJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Theory / approximation"
@@ -6290,7 +6290,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6300,12 +6300,12 @@
     "authors": "Boyang Yan, Zhijing Yang, Junjie Zheng, Yiding Tang, Hui Zhang",
     "year": 2025,
     "venue": "Neurocomputing",
-    "citations": 0,
+    "citations": 5,
     "link": "https://doi.org/10.1016/J.NEUCOM.2025.130794",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/ijon/YanYZTZ25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "36skA9oaoMkJ",
     "fairness_notion": "Individual fairness",
     "work_nature": [
       "Deep / ML"
@@ -6317,7 +6317,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6332,7 +6332,7 @@
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/icic/LiYZZ25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "VIynG5b5w8kJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Deep / ML"
@@ -6354,12 +6354,12 @@
     "authors": "Sayan Bandyapadhyay, Tianzhi Chen, Zachary Friggstad, Mahya Jamshidian",
     "year": 2025,
     "venue": "IPCO",
-    "citations": 0,
+    "citations": 7,
     "link": "https://doi.org/10.1007/978-3-031-93112-3_4",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/ipco/BandyapadhyayCFJ25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "tVGYW50gTM0J",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Theory / approximation"
@@ -6371,7 +6371,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6381,12 +6381,12 @@
     "authors": "Sandip Banerjee, Yair Bartal, Lee-Ad Gottlieb, Alon Hovav",
     "year": 2025,
     "venue": "CoRR",
-    "citations": 0,
+    "citations": 12,
     "link": "https://doi.org/10.48550/ARXIV.2501.17708",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/journals/corr/abs-2501-17708",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "O93sXzZfC34J",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Algorithms / systems"
@@ -6398,7 +6398,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6408,12 +6408,12 @@
     "authors": "Qianqian Wang, Haiming Xu, Meiling Liu, Wei Feng, Xiangdong Zhang",
     "year": 2025,
     "venue": "IJCAI",
-    "citations": 0,
+    "citations": 3,
     "link": "https://doi.org/10.24963/IJCAI.2025/710",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/ijcai/WangXLFZ25",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "ixeJaMeSYHEJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Deep / ML"
@@ -6425,7 +6425,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   },
@@ -6435,12 +6435,12 @@
     "authors": "Xiaoliang Wu, Qilong Feng, Junyu Huang, Jianxin Wang",
     "year": 2025,
     "venue": "IJCAI",
-    "citations": 0,
+    "citations": 2,
     "link": "https://doi.org/10.24963/IJCAI.2025/67",
     "pdf": "",
     "bib_link": "https://dblp.org/rec/conf/ijcai/WuFH025",
     "bib_entry": "",
-    "scholar_id": "",
+    "scholar_id": "t7seoZrL1roJ",
     "fairness_notion": "Group fairness (balance)",
     "work_nature": [
       "Theory / approximation",
@@ -6453,7 +6453,7 @@
     "ai_labeled": true,
     "ai_notes": false,
     "possible_duplicate_of": "",
-    "citations_updated": "",
+    "citations_updated": "2026-12-05",
     "added": "2026-12-03",
     "status": ""
   }
